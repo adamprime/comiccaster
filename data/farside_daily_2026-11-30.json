@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-11-30",
+  "scraped_at": "2026-11-30T09:20:55.050540+00:00",
+  "comics": [
+    {
+      "id": "23061",
+      "date": "2026-11-30",
+      "url": "https://www.thefarside.com/2026/11/30/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F57d985f0d0d10137c639005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/57d985f0d0d10137c639005056a9545d",
+      "caption": "\u201cOkay, sir, would you like inferno or non-inferno? \u2026 Ha! Just kidding. It\u2019s all inferno, of course\u2014I just get a kick out of saying that.\u201d",
+      "title": "\u201cOkay, sir, would you like inferno or non-inferno? \u2026 Ha! ..."
+    },
+    {
+      "id": "23062",
+      "date": "2026-11-30",
+      "url": "https://www.thefarside.com/2026/11/30/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F65c941b0cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/65c941b0cdd30137c56b005056a9545d",
+      "caption": "\u201cAnd so, after being frozen in ice for almost 50,000 years, we\u2019ll ask our friend here what dramatic changes he\u2019s noticed.\u201d",
+      "title": "\u201cAnd so, after being frozen in ice for almost 50,000 year..."
+    },
+    {
+      "id": "23063",
+      "date": "2026-11-30",
+      "url": "https://www.thefarside.com/2026/11/30/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F50e35550df110137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/50e35550df110137cbaf005056a9545d",
+      "caption": "Business lunch",
+      "title": "Business lunch"
+    },
+    {
+      "id": "23064",
+      "date": "2026-11-30",
+      "url": "https://www.thefarside.com/2026/11/30/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F57144050d8ba0137c959005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/57144050d8ba0137c959005056a9545d",
+      "caption": "When imprinting studies go awry",
+      "title": "When imprinting studies go awry"
+    },
+    {
+      "id": "23065",
+      "date": "2026-11-30",
+      "url": "https://www.thefarside.com/2026/11/30/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa8475490fa830137d52f005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a8475490fa830137d52f005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23065"
+    }
+  ]
+}

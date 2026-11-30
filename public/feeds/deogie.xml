@@ -1,25 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Deogie! - TinyView</title><link>https://tinyview.com/deogie</link><description>Daily Deogie! comic strip by Deogie from TinyView</description><atom:link href="https://comiccaster.xyz/feeds/deogie.xml" rel="self" type="application/rss+xml"/><category>TinyView</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 09:21:41 +0000</lastBuildDate><ttl>1440</ttl><item><title>Deogie!</title><link>https://tinyview.com/deogie/2026/08/24/powerful-magic</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
-&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;works everytime.&lt;/p&gt;
+<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Deogie! - TinyView</title><link>https://tinyview.com/deogie</link><description>Daily Deogie! comic strip by Deogie from TinyView</description><atom:link href="https://comiccaster.xyz/feeds/deogie.xml" rel="self" type="application/rss+xml"/><category>TinyView</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 09:22:21 +0000</lastBuildDate><ttl>1440</ttl><item><title>Deogie!</title><link>https://tinyview.com/deogie/2026/11/28/walkies</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;how dare Pervis. How dare he&lt;/p&gt;
     &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/Deogie-Banner.jpg" alt="Cover Image" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Cover Image&lt;/div&gt;
+        &lt;img src="https://cdn.tinyview.com/deogie/2026/11/28/walkies/112926.png" alt="https://cdn.tinyview.com/deogie/2026/11/28/walkies/112926.png" style="max-width: 100%; height: auto;" loading="lazy"&gt;
     &lt;/div&gt;
     &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0003_Layer-373.jpg" alt="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0003_Layer-373.jpg" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-    &lt;/div&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0002_Layer-378.jpg" alt="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0002_Layer-378.jpg" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-    &lt;/div&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0001_Layer-379.jpg" alt="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0001_Layer-379.jpg" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-    &lt;/div&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0000_Layer-380.jpg" alt="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/_0003s_0000_Layer-380.jpg" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-    &lt;/div&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.tinyview.com/deogie/2026/08/24/powerful-magic/bonus-panel-for-real.jpg" alt="bonus-panel-image" style="max-width: 100%; height: auto;" loading="lazy"&gt;
+        &lt;img src="https://cdn.tinyview.com/deogie/2026/11/28/walkies/Bonus_Panel-112926.png" alt="bonus-panel-image" style="max-width: 100%; height: auto;" loading="lazy"&gt;
         &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;bonus-panel-image&lt;/div&gt;
     &lt;/div&gt;
+    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
+        &lt;img src="https://cdn.tinyview.com/deogie/2026/11/28/walkies/Deogie_Banner-112926.png" alt="walkies" style="max-width: 100%; height: auto;" loading="lazy"&gt;
+        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;walkies&lt;/div&gt;
+    &lt;/div&gt;
 &lt;/div&gt;
-</description><guid isPermaLink="false">https://tinyview.com/deogie/2026/08/24/powerful-magic</guid><pubDate>Mon, 24 Aug 2026 23:59:59 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://tinyview.com/deogie/2026/11/28/walkies</guid><pubDate>Sat, 28 Nov 2026 23:59:59 +0000</pubDate><comiccaster:images>https://cdn.tinyview.com/deogie/2026/11/28/walkies/112926.png https://cdn.tinyview.com/deogie/2026/11/28/walkies/Bonus_Panel-112926.png https://cdn.tinyview.com/deogie/2026/11/28/walkies/Deogie_Banner-112926.png</comiccaster:images></item></channel></rss>
