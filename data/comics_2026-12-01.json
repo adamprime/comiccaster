@@ -32,11 +32,35 @@
     "category": "political"
   },
   {
+    "name": "Joey Weatherford",
+    "slug": "joey-weatherford",
+    "image_url": "https://featureassets.gocomics.com/assets/d4821350cfd1013fd648005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-01",
+    "url": "https://www.gocomics.com/joey-weatherford/2026/12/01",
+    "category": "political"
+  },
+  {
     "name": "Joe Pett",
     "slug": "joelpett",
     "image_url": "https://featureassets.gocomics.com/assets/c4ab7180cf36013fd62a005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-01",
     "url": "https://www.gocomics.com/joelpett/2026/12/01",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Stahler",
+    "slug": "jeffstahler",
+    "image_url": "https://featureassets.gocomics.com/assets/f1fb8900cfd9013fd64b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-01",
+    "url": "https://www.gocomics.com/jeffstahler/2026/12/01",
+    "category": "political"
+  },
+  {
+    "name": "Henry Payne",
+    "slug": "henrypayne",
+    "image_url": "https://featureassets.gocomics.com/assets/d96c11f0cfd6013fd64a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-01",
+    "url": "https://www.gocomics.com/henrypayne/2026/12/01",
     "category": "political"
   },
   {
@@ -701,6 +725,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/54b13c80ca4b013fd550005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-01",
     "url": "https://www.gocomics.com/grand-avenue/2026/12/01",
+    "category": "daily"
+  },
+  {
+    "name": "Glasbergen Cartoons",
+    "slug": "glasbergen-cartoons",
+    "image_url": "https://featureassets.gocomics.com/assets/405494c0cfb9013fd63f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-01",
+    "url": "https://www.gocomics.com/glasbergen-cartoons/2026/12/01",
     "category": "daily"
   },
   {
