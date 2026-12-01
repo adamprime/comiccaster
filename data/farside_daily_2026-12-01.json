@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-01",
+  "scraped_at": "2026-12-01T09:21:03.839750+00:00",
+  "comics": [
+    {
+      "id": "23066",
+      "date": "2026-12-01",
+      "url": "https://www.thefarside.com/2026/12/01/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fe194f2f002800138d7bb005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/e194f2f002800138d7bb005056a9545d",
+      "caption": "\u201cAnd the murderer is \u2026 THE BUTLER! Yes, the butler\u2014who, I\u2019m convinced, first gored the Colonel to death before trampling him to smithereens.\u201d",
+      "title": "\u201cAnd the murderer is \u2026 THE BUTLER! Yes, the butler\u2014who, I..."
+    },
+    {
+      "id": "23067",
+      "date": "2026-12-01",
+      "url": "https://www.thefarside.com/2026/12/01/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fd9ec8e60e47c0137cd9e005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/d9ec8e60e47c0137cd9e005056a9545d",
+      "caption": "\u201cJohnson, back off! It\u2019s an Armandia lidderdalii , all right\u2014but it\u2019s rabid!\u201d",
+      "title": "\u201cJohnson, back off! It\u2019s an Armandia lidderdalii , all ri..."
+    },
+    {
+      "id": "23068",
+      "date": "2026-12-01",
+      "url": "https://www.thefarside.com/2026/12/01/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F24384970e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/24384970e9ef0137cf93005056a9545d",
+      "caption": "\u201cHello, ladies and gentlemen, Engineer Matthews here. \u2026 Better take your seats and put them drinks down, \u2019cause around this corner we always hit some pretty bad trackulence.\u201d",
+      "title": "\u201cHello, ladies and gentlemen, Engineer Matthews here"
+    },
+    {
+      "id": "23069",
+      "date": "2026-12-01",
+      "url": "https://www.thefarside.com/2026/12/01/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F424a4d30ea250137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/424a4d30ea250137cfba005056a9545d",
+      "caption": "Like frozen sentries of the Serengeti, the century-old termite mounds had withstood all tests of time and foe\u2014all tests, that is, except the one involving drunken aardvarks and a stolen wrecking ball.",
+      "title": "Like frozen sentries of the Serengeti, the century-old te..."
+    },
+    {
+      "id": "23070",
+      "date": "2026-12-01",
+      "url": "https://www.thefarside.com/2026/12/01/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F54854fb0cdd40137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/54854fb0cdd40137c56b005056a9545d",
+      "caption": "\u201cThis is General Sherman! The march to the sea is over! Turn back, I say! HALT! HAAAAAALT!\u201d",
+      "title": "\u201cThis is General Sherman! The march to the sea is over! T..."
+    }
+  ]
+}
