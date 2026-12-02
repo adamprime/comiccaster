@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-02",
+  "scraped_at": "2026-12-02T09:21:19.600586+00:00",
+  "comics": [
+    {
+      "id": "23071",
+      "date": "2026-12-02",
+      "url": "https://www.thefarside.com/2026/12/02/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fcc77ae90df100137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/cc77ae90df100137cbaf005056a9545d",
+      "caption": "\u201cSkunk sandwich, Bill \u2026 mmmmm \u2026 skunk sandwich. \u2026 Trade for that banana?\u201d",
+      "title": "\u201cSkunk sandwich, Bill \u2026 mmmmm \u2026 skunk sandwich"
+    },
+    {
+      "id": "23072",
+      "date": "2026-12-02",
+      "url": "https://www.thefarside.com/2026/12/02/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F04cb8f20e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/04cb8f20e85a0137cedf005056a9545d",
+      "caption": "The growing field of animal liposuction",
+      "title": "The growing field of animal liposuction"
+    },
+    {
+      "id": "23073",
+      "date": "2026-12-02",
+      "url": "https://www.thefarside.com/2026/12/02/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F8f3583d0ea250137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/8f3583d0ea250137cfba005056a9545d",
+      "caption": "\u201cYou know, sometimes I sort of enjoy this herd mentality.\u201d",
+      "title": "\u201cYou know, sometimes I sort of enjoy this herd mentality"
+    },
+    {
+      "id": "23074",
+      "date": "2026-12-02",
+      "url": "https://www.thefarside.com/2026/12/02/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fee45e11c58c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ee45e11c58c311ea8bf6005056a9",
+      "caption": "Early microbiologists",
+      "title": "Early microbiologists"
+    },
+    {
+      "id": "23075",
+      "date": "2026-12-02",
+      "url": "https://www.thefarside.com/2026/12/02/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fee45730158c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ee45730158c311ea8bf6005056a9",
+      "caption": "",
+      "title": "The Far Side #23075"
+    }
+  ]
+}
