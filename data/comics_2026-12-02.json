@@ -8,6 +8,14 @@
     "category": "political"
   },
   {
+    "name": "Scott Stantis",
+    "slug": "scottstantis",
+    "image_url": "https://featureassets.gocomics.com/assets/0e0ad6e0d0a5013fd68c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/scottstantis/2026/12/02",
+    "category": "political"
+  },
+  {
     "name": "Robert Ariail",
     "slug": "robert-ariail",
     "image_url": "https://featureassets.gocomics.com/assets/858a28b0cfd6013fd64a005056a9545d?optimizer=image&width=2800&quality=85",
@@ -21,6 +29,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/2a94dde0cfef013fd659005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-02",
     "url": "https://www.gocomics.com/bill-bramhall/2026/12/02",
+    "category": "political"
+  },
+  {
+    "name": "Matt Wuerker",
+    "slug": "mattwuerker",
+    "image_url": "https://featureassets.gocomics.com/assets/e3fb8900d094013fd685005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/mattwuerker/2026/12/02",
     "category": "political"
   },
   {
@@ -53,6 +69,30 @@
     "image_url": "https://featureassets.gocomics.com/assets/7daa2e60cfe7013fd653005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-02",
     "url": "https://www.gocomics.com/jen-sorensen/2026/12/02",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Stahler",
+    "slug": "jeffstahler",
+    "image_url": "https://featureassets.gocomics.com/assets/6b423ab0d0a8013fd68f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/jeffstahler/2026/12/02",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Danziger",
+    "slug": "jeffdanziger",
+    "image_url": "https://featureassets.gocomics.com/assets/b0cf16d0d09c013fd687005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/jeffdanziger/2026/12/02",
+    "category": "political"
+  },
+  {
+    "name": "Drew Sheneman",
+    "slug": "drewsheneman",
+    "image_url": "https://featureassets.gocomics.com/assets/ae999520d09c013fd687005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/drewsheneman/2026/12/02",
     "category": "political"
   },
   {
@@ -205,6 +245,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/7cc05da09e3a013fcbbe005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-02",
     "url": "https://www.gocomics.com/calvinandhobbes/2026/12/02",
+    "category": "daily"
+  },
+  {
+    "name": "Buni",
+    "slug": "buni",
+    "image_url": "https://featureassets.gocomics.com/assets/aeb9c4d0d084013fd67e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-02",
+    "url": "https://www.gocomics.com/buni/2026/12/02",
     "category": "daily"
   },
   {
