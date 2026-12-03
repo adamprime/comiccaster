@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-03",
+  "scraped_at": "2026-12-03T09:20:37.671375+00:00",
+  "comics": [
+    {
+      "id": "23076",
+      "date": "2026-12-03",
+      "url": "https://www.thefarside.com/2026/12/03/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fe4bc7430e6f90137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/e4bc7430e6f90137ce50005056a9545d",
+      "caption": "\u201cOkay, Mr. Dittman, remember: That brain is only a temporary, so don\u2019t think too hard with it.\u201d",
+      "title": "\u201cOkay, Mr"
+    },
+    {
+      "id": "23077",
+      "date": "2026-12-03",
+      "url": "https://www.thefarside.com/2026/12/03/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F4fb30e20fa880137d531005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/4fb30e20fa880137d531005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23077"
+    },
+    {
+      "id": "23078",
+      "date": "2026-12-03",
+      "url": "https://www.thefarside.com/2026/12/03/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F9ef32840d1b30137c6a2005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/9ef32840d1b30137c6a2005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23078"
+    },
+    {
+      "id": "23079",
+      "date": "2026-12-03",
+      "url": "https://www.thefarside.com/2026/12/03/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fee47f55358c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ee47f55358c311ea8bf6005056a9",
+      "caption": "\u201cHold it right there, Doreen! \u2026 Leave if you must\u2014but the dog stays! \u201d",
+      "title": "\u201cHold it right there, Doreen! \u2026 Leave if you must\u2014but the..."
+    },
+    {
+      "id": "23080",
+      "date": "2026-12-03",
+      "url": "https://www.thefarside.com/2026/12/03/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F11d9bef0e85c0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/11d9bef0e85c0137cedf005056a9545d",
+      "caption": "Acts of God",
+      "title": "Acts of God"
+    }
+  ]
+}
