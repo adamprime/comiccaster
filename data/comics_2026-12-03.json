@@ -32,11 +32,27 @@
     "category": "political"
   },
   {
+    "name": "Nick Anderson",
+    "slug": "nickanderson",
+    "image_url": "https://featureassets.gocomics.com/assets/ece1b0a0d174013fd6ce005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-03",
+    "url": "https://www.gocomics.com/nickanderson/2026/12/03",
+    "category": "political"
+  },
+  {
     "name": "Mike Luckovich",
     "slug": "mikeluckovich",
     "image_url": "https://featureassets.gocomics.com/assets/0befd2d0d0d9013fd6a8005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-03",
     "url": "https://www.gocomics.com/mikeluckovich/2026/12/03",
+    "category": "political"
+  },
+  {
+    "name": "Matt Wuerker",
+    "slug": "mattwuerker",
+    "image_url": "https://featureassets.gocomics.com/assets/2dbb2d50d173013fd6cd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-03",
+    "url": "https://www.gocomics.com/mattwuerker/2026/12/03",
     "category": "political"
   },
   {
@@ -53,6 +69,22 @@
     "image_url": "https://featureassets.gocomics.com/assets/42f48050d166013fd6c6005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-03",
     "url": "https://www.gocomics.com/joey-weatherford/2026/12/03",
+    "category": "political"
+  },
+  {
+    "name": "Joe Heller",
+    "slug": "joe-heller",
+    "image_url": "https://featureassets.gocomics.com/assets/40037f70d189013fd6d7005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-03",
+    "url": "https://www.gocomics.com/joe-heller/2026/12/03",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Danziger",
+    "slug": "jeffdanziger",
+    "image_url": "https://featureassets.gocomics.com/assets/9ae902d0d176013fd6d0005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-03",
+    "url": "https://www.gocomics.com/jeffdanziger/2026/12/03",
     "category": "political"
   },
   {
@@ -85,6 +117,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/4b8b0840d0e1013fd6ac005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-03",
     "url": "https://www.gocomics.com/clayjones/2026/12/03",
+    "category": "political"
+  },
+  {
+    "name": "Chris Britt",
+    "slug": "chrisbritt",
+    "image_url": "https://featureassets.gocomics.com/assets/a67da3d0d1ae013fd6e5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-03",
+    "url": "https://www.gocomics.com/chrisbritt/2026/12/03",
     "category": "political"
   },
   {

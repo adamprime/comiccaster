@@ -56,6 +56,14 @@
     "category": "political"
   },
   {
+    "name": "Jeff Danziger",
+    "slug": "jeffdanziger",
+    "image_url": "https://featureassets.gocomics.com/assets/62b48a60d237013fd6fd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-04",
+    "url": "https://www.gocomics.com/jeffdanziger/2026/12/04",
+    "category": "political"
+  },
+  {
     "name": "Gary Varvel",
     "slug": "garyvarvel",
     "image_url": "https://featureassets.gocomics.com/assets/259edbc0d1d8013fd6ec005056a9545d?optimizer=image&width=2800&quality=85",
@@ -504,6 +512,14 @@
     "category": "daily"
   },
   {
+    "name": "Auntie Acid",
+    "slug": "aunty-acid",
+    "image_url": "https://featureassets.gocomics.com/assets/963899a0d1f9013fd6ef005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-04",
+    "url": "https://www.gocomics.com/aunty-acid/2026/12/04",
+    "category": "daily"
+  },
+  {
     "name": "Arlo And Janis",
     "slug": "arloandjanis",
     "image_url": "https://featureassets.gocomics.com/assets/9bb25f70ca4e013fd553005056a9545d?optimizer=image&width=2800&quality=85",
@@ -829,6 +845,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/6d44ce50729b012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
     "date": "2026-12-04",
     "url": "https://www.gocomics.com/geech/2026/12/04",
+    "category": "daily"
+  },
+  {
+    "name": "Gaturro",
+    "slug": "gaturro",
+    "image_url": "https://featureassets.gocomics.com/assets/2e148010d22d013fd6f9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-04",
+    "url": "https://www.gocomics.com/gaturro/2026/12/04",
     "category": "daily"
   },
   {
