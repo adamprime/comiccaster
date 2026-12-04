@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-04",
+  "scraped_at": "2026-12-04T09:21:57.025064+00:00",
+  "comics": [
+    {
+      "id": "23081",
+      "date": "2026-12-04",
+      "url": "https://www.thefarside.com/2026/12/04/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fe97b9860e92e0137cf47005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/e97b9860e92e0137cf47005056a9545d",
+      "caption": "Calf delinquents",
+      "title": "Calf delinquents"
+    },
+    {
+      "id": "23082",
+      "date": "2026-12-04",
+      "url": "https://www.thefarside.com/2026/12/04/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F32fd6e00e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/32fd6e00e9ef0137cf93005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23082"
+    },
+    {
+      "id": "23083",
+      "date": "2026-12-04",
+      "url": "https://www.thefarside.com/2026/12/04/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F042ed8c0cdd60137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/042ed8c0cdd60137c56b005056a9545d",
+      "caption": "\u201cUh-oh, Gladys. \u2026 Looks like your Sidney has had too much to drink again.\u201d",
+      "title": "\u201cUh-oh, Gladys"
+    },
+    {
+      "id": "23084",
+      "date": "2026-12-04",
+      "url": "https://www.thefarside.com/2026/12/04/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fdde77f50e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/dde77f50e9ef0137cf93005056a9545d",
+      "caption": "The Angel of Migraines",
+      "title": "The Angel of Migraines"
+    },
+    {
+      "id": "23085",
+      "date": "2026-12-04",
+      "url": "https://www.thefarside.com/2026/12/04/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fafd29560e4850137cda5005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/afd29560e4850137cda5005056a9545d",
+      "caption": "\u201cYou know, it was just supposed to be a way \nto trick this little girl \u2026 but off and on, I\u2019ve been dressing up\nas a grandmother ever since.\u201d",
+      "title": "\u201cYou know, it was just supposed to be a way \nto trick thi..."
+    }
+  ]
+}
