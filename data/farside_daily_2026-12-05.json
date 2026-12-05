@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-05",
+  "scraped_at": "2026-12-05T09:21:22.126156+00:00",
+  "comics": [
+    {
+      "id": "23086",
+      "date": "2026-12-05",
+      "url": "https://www.thefarside.com/2026/12/05/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fee46089158c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ee46089158c311ea8bf6005056a9",
+      "caption": "\u201cLatte, Jed?\u201d",
+      "title": "\u201cLatte, Jed?\u201d"
+    },
+    {
+      "id": "23087",
+      "date": "2026-12-05",
+      "url": "https://www.thefarside.com/2026/12/05/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fc1954320e47c0137cd9e005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/c1954320e47c0137cd9e005056a9545d",
+      "caption": "Amidst congratulatory applause, Cindy leaves the group.",
+      "title": "Amidst congratulatory applause, Cindy leaves the group"
+    }
+  ]
+}
