@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-06",
+  "scraped_at": "2026-12-06T09:20:47.494147+00:00",
+  "comics": [
+    {
+      "id": "23088",
+      "date": "2026-12-06",
+      "url": "https://www.thefarside.com/2026/12/06/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F2a671fa0d7410137c8a6005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/2a671fa0d7410137c8a6005056a9545d",
+      "caption": "\u201cOh, that\u2019s Bernie Harrison from down the block. ... Bernie has lost his mind.\u201d",
+      "title": "\u201cOh, that\u2019s Bernie Harrison from down the block"
+    },
+    {
+      "id": "23089",
+      "date": "2026-12-06",
+      "url": "https://www.thefarside.com/2026/12/06/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fc9cc7890e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/c9cc7890e9ef0137cf93005056a9545d",
+      "caption": "Suddenly, the car struck a pothole, the glove box flew open, and Sparky knew the date was basically over.",
+      "title": "Suddenly, the car struck a pothole, the glove box flew op..."
+    }
+  ]
+}
