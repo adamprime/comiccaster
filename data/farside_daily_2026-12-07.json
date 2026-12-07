@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-07",
+  "scraped_at": "2026-12-07T09:09:54.603151+00:00",
+  "comics": [
+    {
+      "id": "23090",
+      "date": "2026-12-07",
+      "url": "https://www.thefarside.com/2026/12/07/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fca422390ea250137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ca422390ea250137cfba005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23090"
+    },
+    {
+      "id": "23091",
+      "date": "2026-12-07",
+      "url": "https://www.thefarside.com/2026/12/07/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fad20baa0e6f90137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ad20baa0e6f90137ce50005056a9545d",
+      "caption": "\u201cSay, Anthony, this looks like a pleasant little place.\u201d",
+      "title": "\u201cSay, Anthony, this looks like a pleasant little place"
+    },
+    {
+      "id": "23092",
+      "date": "2026-12-07",
+      "url": "https://www.thefarside.com/2026/12/07/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fe09cd5b0dcc90137caaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/e09cd5b0dcc90137caaf005056a9545d",
+      "caption": "Pirate school",
+      "title": "Pirate school"
+    },
+    {
+      "id": "23093",
+      "date": "2026-12-07",
+      "url": "https://www.thefarside.com/2026/12/07/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Ff3214940e6f90137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/f3214940e6f90137ce50005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23093"
+    },
+    {
+      "id": "23094",
+      "date": "2026-12-07",
+      "url": "https://www.thefarside.com/2026/12/07/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Ffd058ae0e4790137cd9d005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/fd058ae0e4790137cd9d005056a9545d",
+      "caption": "Bird cellars",
+      "title": "Bird cellars"
+    }
+  ]
+}
