@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-08",
+  "scraped_at": "2026-12-08T09:21:00.991704+00:00",
+  "comics": [
+    {
+      "id": "23095",
+      "date": "2026-12-08",
+      "url": "https://www.thefarside.com/2026/12/08/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F46ae5f20e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/46ae5f20e85a0137cedf005056a9545d",
+      "caption": "\u201cOh, man! You must be looking for Apartment 3-G , Mary Worth , or one of those serious-type cartoons.\u201d",
+      "title": "\u201cOh, man! You must be looking for Apartment 3-G , Mary Wo..."
+    },
+    {
+      "id": "23096",
+      "date": "2026-12-08",
+      "url": "https://www.thefarside.com/2026/12/08/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F2cf73180cdd40137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/2cf73180cdd40137c56b005056a9545d",
+      "caption": "\u201cThat won\u2019t be necessary, Carl. \u2026 I think we can safely conclude that they\u2019re definitely not afraid of mice.\u201d",
+      "title": "\u201cThat won\u2019t be necessary, Carl"
+    },
+    {
+      "id": "23097",
+      "date": "2026-12-08",
+      "url": "https://www.thefarside.com/2026/12/08/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F33619b80e92f0137cf47005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/33619b80e92f0137cf47005056a9545d",
+      "caption": "Early plumbers",
+      "title": "Early plumbers"
+    },
+    {
+      "id": "23098",
+      "date": "2026-12-08",
+      "url": "https://www.thefarside.com/2026/12/08/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F196f1750cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/196f1750cdd30137c56b005056a9545d",
+      "caption": "\u201cThe curse of every albatross\u2014that ship\u2019s been following us\nfor days!\u201d",
+      "title": "\u201cThe curse of every albatross\u2014that ship\u2019s been following ..."
+    },
+    {
+      "id": "23099",
+      "date": "2026-12-08",
+      "url": "https://www.thefarside.com/2026/12/08/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F52635d60e6f90137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/52635d60e6f90137ce50005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23099"
+    }
+  ]
+}
