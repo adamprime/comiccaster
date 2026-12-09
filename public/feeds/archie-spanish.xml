@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Archie Spanish - Creators</title><link>https://www.creators.com/read/archie-spanish</link><description>Daily Archie Spanish comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/archie-spanish.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>es</language><lastBuildDate>Tue, 08 Dec 2026 09:22:29 +0000</lastBuildDate><ttl>1440</ttl><item><title>Archie Spanish for Dec 08, 2026</title><link>https://www.creators.com/read/archie-spanish/12/26/428147</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Archie Spanish - Creators</title><link>https://www.creators.com/read/archie-spanish</link><description>Daily Archie Spanish comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/archie-spanish.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>es</language><lastBuildDate>Wed, 09 Dec 2026 09:22:56 +0000</lastBuildDate><ttl>1440</ttl><item><title>Archie Spanish for Dec 09, 2026</title><link>https://www.creators.com/read/archie-spanish/12/26/428148</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-12-09&lt;/p&gt;
+    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
+        &lt;img src="https://cdn.alphacomedy.com/49/2026/12_09_26_79d6bdfb10197f7bb8e752acbfd3bc6e.jpg" alt="Archie Spanish" style="max-width: 100%; height: auto;" loading="lazy"&gt;
+        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Archie Spanish&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</description><guid isPermaLink="false">https://www.creators.com/read/archie-spanish/12/26/428148</guid><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/49/2026/12_09_26_79d6bdfb10197f7bb8e752acbfd3bc6e.jpg</comiccaster:images></item><item><title>Archie Spanish for Dec 08, 2026</title><link>https://www.creators.com/read/archie-spanish/12/26/428147</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
 &lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-12-08&lt;/p&gt;
     &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
         &lt;img src="https://cdn.alphacomedy.com/49/2026/12_08_26_731194809ef4201bcf08a8edaf38dfef.jpg" alt="Archie Spanish" style="max-width: 100%; height: auto;" loading="lazy"&gt;
@@ -160,11 +167,4 @@
         &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Archie Spanish&lt;/div&gt;
     &lt;/div&gt;
 &lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/archie-spanish/11/26/426802</guid><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/49/2026/11_16_26_f746ca962a17d836746555dbbc3358e3.jpg</comiccaster:images></item><item><title>Archie Spanish for Nov 15, 2026</title><link>https://www.creators.com/read/archie-spanish/11/26/426801</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
-&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-11-15&lt;/p&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.alphacomedy.com/49/2026/11_15_26_f1705b9118358684f2a7e865296e12c4.jpg" alt="Archie Spanish" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Archie Spanish&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/archie-spanish/11/26/426801</guid><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/49/2026/11_15_26_f1705b9118358684f2a7e865296e12c4.jpg</comiccaster:images></item></channel></rss>
+</description><guid isPermaLink="false">https://www.creators.com/read/archie-spanish/11/26/426802</guid><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/49/2026/11_16_26_f746ca962a17d836746555dbbc3358e3.jpg</comiccaster:images></item></channel></rss>

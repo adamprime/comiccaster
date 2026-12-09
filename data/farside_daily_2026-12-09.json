@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-09",
+  "scraped_at": "2026-12-09T09:21:22.375969+00:00",
+  "comics": [
+    {
+      "id": "23100",
+      "date": "2026-12-09",
+      "url": "https://www.thefarside.com/2026/12/09/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F372db540e3ae0137cd49005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/372db540e3ae0137cd49005056a9545d",
+      "caption": "Ineffective tools of persuasion",
+      "title": "Ineffective tools of persuasion"
+    },
+    {
+      "id": "23101",
+      "date": "2026-12-09",
+      "url": "https://www.thefarside.com/2026/12/09/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F67bacd00ea250137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/67bacd00ea250137cfba005056a9545d",
+      "caption": "When things got slow in the midday heat, Arnie would often break out his trunk puppet.",
+      "title": "When things got slow in the midday heat, Arnie would ofte..."
+    },
+    {
+      "id": "23102",
+      "date": "2026-12-09",
+      "url": "https://www.thefarside.com/2026/12/09/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F1caa8600e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/1caa8600e9ef0137cf93005056a9545d",
+      "caption": "\u201cOh, this is so exciting! ... You know, no one\u2019s played that thing for years!\u201d",
+      "title": "\u201cOh, this is so exciting!"
+    },
+    {
+      "id": "23103",
+      "date": "2026-12-09",
+      "url": "https://www.thefarside.com/2026/12/09/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F30840410df120137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/30840410df120137cbaf005056a9545d",
+      "caption": "The portrait of Dorian Cow",
+      "title": "The portrait of Dorian Cow"
+    },
+    {
+      "id": "23104",
+      "date": "2026-12-09",
+      "url": "https://www.thefarside.com/2026/12/09/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fcb1debb0e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/cb1debb0e9ef0137cf93005056a9545d",
+      "caption": "Clark\u2019s mother",
+      "title": "Clark\u2019s mother"
+    }
+  ]
+}
