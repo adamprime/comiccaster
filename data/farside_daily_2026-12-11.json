@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-11",
+  "scraped_at": "2026-12-11T09:21:23.144942+00:00",
+  "comics": [
+    {
+      "id": "23110",
+      "date": "2026-12-11",
+      "url": "https://www.thefarside.com/2026/12/11/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F9ec0efb0d8b90137c959005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/9ec0efb0d8b90137c959005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23110"
+    },
+    {
+      "id": "23111",
+      "date": "2026-12-11",
+      "url": "https://www.thefarside.com/2026/12/11/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F6c06bc90df110137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/6c06bc90df110137cbaf005056a9545d",
+      "caption": "\u201cAirrrrr spearrrr \u2026 airrrrr spearrrr! \u2026 \u201d",
+      "title": "\u201cAirrrrr spearrrr \u2026 airrrrr spearrrr! \u2026 \u201d"
+    },
+    {
+      "id": "23112",
+      "date": "2026-12-11",
+      "url": "https://www.thefarside.com/2026/12/11/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa97cf4f0cdd20137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a97cf4f0cdd20137c56b005056a9545d",
+      "caption": "\u201cSay, Ernie \u2026 that looks like Sally across the street. \u2026 And she\u2019s with some guy.\u201d",
+      "title": "\u201cSay, Ernie \u2026 that looks like Sally across the street"
+    },
+    {
+      "id": "23113",
+      "date": "2026-12-11",
+      "url": "https://www.thefarside.com/2026/12/11/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F95acc6e758c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/95acc6e758c311ea8bf6005056a9",
+      "caption": "\u201cGesundheit!\u201d",
+      "title": "\u201cGesundheit!\u201d"
+    },
+    {
+      "id": "23114",
+      "date": "2026-12-11",
+      "url": "https://www.thefarside.com/2026/12/11/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F29e8b100cdd50137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/29e8b100cdd50137c56b005056a9545d",
+      "caption": "\u201cHey! What\u2019s this Drosophila melanogaster doing in my soup?\u201d",
+      "title": "\u201cHey! What\u2019s this Drosophila melanogaster doing in my soup?\u201d"
+    }
+  ]
+}
