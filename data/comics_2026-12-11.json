@@ -32,11 +32,27 @@
     "category": "political"
   },
   {
+    "name": "Rob Rogers",
+    "slug": "robrogers",
+    "image_url": "https://featureassets.gocomics.com/assets/b985f8c0d7c8013fd827005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/robrogers/2026/12/11",
+    "category": "political"
+  },
+  {
     "name": "Mike Luckovich",
     "slug": "mikeluckovich",
     "image_url": "https://featureassets.gocomics.com/assets/241bf100d71e013fd808005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-11",
     "url": "https://www.gocomics.com/mikeluckovich/2026/12/11",
+    "category": "political"
+  },
+  {
+    "name": "Matt Davies",
+    "slug": "mattdavies",
+    "image_url": "https://featureassets.gocomics.com/assets/91f553e0d7c8013fd827005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/mattdavies/2026/12/11",
     "category": "political"
   },
   {
@@ -69,6 +85,22 @@
     "image_url": "https://featureassets.gocomics.com/assets/8466db20d6e8013fd7f3005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-11",
     "url": "https://www.gocomics.com/joey-weatherford/2026/12/11",
+    "category": "political"
+  },
+  {
+    "name": "Jack Ohman",
+    "slug": "jackohman",
+    "image_url": "https://featureassets.gocomics.com/assets/747440a0d7e1013fd82f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/jackohman/2026/12/11",
+    "category": "political"
+  },
+  {
+    "name": "Gary Markstein",
+    "slug": "garymarkstein",
+    "image_url": "https://featureassets.gocomics.com/assets/abdb5e00d7e8013fd833005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/garymarkstein/2026/12/11",
     "category": "political"
   },
   {

@@ -24,6 +24,14 @@
     "category": "political"
   },
   {
+    "name": "Steve Breen",
+    "slug": "stevebreen",
+    "image_url": "https://featureassets.gocomics.com/assets/82ebc360d7e8013fd833005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-09",
+    "url": "https://www.gocomics.com/stevebreen/2026/12/09",
+    "category": "political"
+  },
+  {
     "name": "Robert Ariail",
     "slug": "robert-ariail",
     "image_url": "https://featureassets.gocomics.com/assets/58d01330d4b0013fd75b005056a9545d?optimizer=image&width=2800&quality=85",
@@ -117,6 +125,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/1f5077b0d64f013fd7d6005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-09",
     "url": "https://www.gocomics.com/jackohman/2026/12/09",
+    "category": "political"
+  },
+  {
+    "name": "Henry Payne",
+    "slug": "henrypayne",
+    "image_url": "https://featureassets.gocomics.com/assets/6d61d270d7cc013fd828005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-09",
+    "url": "https://www.gocomics.com/henrypayne/2026/12/09",
     "category": "political"
   },
   {
