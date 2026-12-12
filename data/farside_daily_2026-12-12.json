@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-12",
+  "scraped_at": "2026-12-12T09:21:04.334320+00:00",
+  "comics": [
+    {
+      "id": "23115",
+      "date": "2026-12-12",
+      "url": "https://www.thefarside.com/2026/12/12/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F2835c0e0cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/2835c0e0cdd30137c56b005056a9545d",
+      "caption": "\u201cAnd while you\u2019re out there, bring in a couple of them\n frozen dinners.\u201d",
+      "title": "\u201cAnd while you\u2019re out there, bring in a couple of them\n f..."
+    },
+    {
+      "id": "23116",
+      "date": "2026-12-12",
+      "url": "https://www.thefarside.com/2026/12/12/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F485e43a0dcca0137caaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/485e43a0dcca0137caaf005056a9545d",
+      "caption": "\u201cSidney! I made a mistake! \u2026 Deposit the $50 check into savings, and put the $500 in cash into checking!\u201d",
+      "title": "\u201cSidney! I made a mistake! \u2026 Deposit the $50 check into s..."
+    }
+  ]
+}
