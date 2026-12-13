@@ -696,6 +696,14 @@
     "category": "daily"
   },
   {
+    "name": "Frog Applause",
+    "slug": "frogapplause",
+    "image_url": "https://featureassets.gocomics.com/assets/e5017f40d92e013fd84e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-13",
+    "url": "https://www.gocomics.com/frogapplause/2026/12/13",
+    "category": "daily"
+  },
+  {
     "name": "Freshly Squeezed",
     "slug": "freshlysqueezed",
     "image_url": "https://featureassets.gocomics.com/assets/7f76fcc03ab30132a73c005056a9545d?optimizer=image&width=2800&quality=85",
@@ -1597,6 +1605,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/78635a50cf20013fd621005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-13",
     "url": "https://www.gocomics.com/rabbitsagainstmagic/2026/12/13",
+    "category": "daily"
+  },
+  {
+    "name": "Questionable Quotebook",
+    "slug": "questionable-quotebook",
+    "image_url": "https://featureassets.gocomics.com/assets/b1a74f50d91a013fd84d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-13",
+    "url": "https://www.gocomics.com/questionable-quotebook/2026/12/13",
     "category": "daily"
   },
   {
