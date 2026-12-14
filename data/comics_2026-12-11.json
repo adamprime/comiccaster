@@ -64,6 +64,14 @@
     "category": "political"
   },
   {
+    "name": "Matt Wuerker",
+    "slug": "mattwuerker",
+    "image_url": "https://featureassets.gocomics.com/assets/c7e653a0da02013fd86e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/mattwuerker/2026/12/11",
+    "category": "political"
+  },
+  {
     "name": "Michael Ramirez",
     "slug": "michaelramirez",
     "image_url": "https://featureassets.gocomics.com/assets/defcc380d665013fd7dd005056a9545d?optimizer=image&width=2800&quality=85",
@@ -101,6 +109,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/747440a0d7e1013fd82f005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-11",
     "url": "https://www.gocomics.com/jackohman/2026/12/11",
+    "category": "political"
+  },
+  {
+    "name": "Henry Payne",
+    "slug": "henrypayne",
+    "image_url": "https://featureassets.gocomics.com/assets/f2a288c0da0b013fd871005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-11",
+    "url": "https://www.gocomics.com/henrypayne/2026/12/11",
     "category": "political"
   },
   {
