@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Rugrats - Creators</title><link>https://www.creators.com/read/rugrats</link><description>Daily Rugrats comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/rugrats.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sun, 13 Dec 2026 09:21:59 +0000</lastBuildDate><ttl>1440</ttl><item><title>Rugrats for Dec 13, 2026</title><link>https://www.creators.com/read/rugrats/12/26/426973</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Rugrats - Creators</title><link>https://www.creators.com/read/rugrats</link><description>Daily Rugrats comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/rugrats.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Mon, 14 Dec 2026 09:22:19 +0000</lastBuildDate><ttl>1440</ttl><item><title>Rugrats for Dec 14, 2026</title><link>https://www.creators.com/read/rugrats/12/26/427280</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-12-14&lt;/p&gt;
+    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
+        &lt;img src="https://cdn.alphacomedy.com/50/2026/12_14_26_6852da790372c874c73f970e968dd236.jpg" alt="Rugrats" style="max-width: 100%; height: auto;" loading="lazy"&gt;
+        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Rugrats&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</description><guid isPermaLink="false">https://www.creators.com/read/rugrats/12/26/427280</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/50/2026/12_14_26_6852da790372c874c73f970e968dd236.jpg</comiccaster:images></item><item><title>Rugrats for Dec 13, 2026</title><link>https://www.creators.com/read/rugrats/12/26/426973</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
 &lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-12-13&lt;/p&gt;
     &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
         &lt;img src="https://cdn.alphacomedy.com/50/2026/12_13_26_4deec3441ef7251c15d994af87d00b59.jpg" alt="Rugrats" style="max-width: 100%; height: auto;" loading="lazy"&gt;
@@ -160,11 +167,4 @@
         &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Rugrats&lt;/div&gt;
     &lt;/div&gt;
 &lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/rugrats/11/26/425989</guid><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/50/2026/11_21_26_0224afb353bf88f459932557a09354d4.jpg</comiccaster:images></item><item><title>Rugrats for Nov 20, 2026</title><link>https://www.creators.com/read/rugrats/11/26/425974</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
-&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-11-20&lt;/p&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.alphacomedy.com/50/2026/11_20_26_65a04bfa66dd23895efa4af1f29c2d38.jpg" alt="Rugrats" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Rugrats&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/rugrats/11/26/425974</guid><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/50/2026/11_20_26_65a04bfa66dd23895efa4af1f29c2d38.jpg</comiccaster:images></item></channel></rss>
+</description><guid isPermaLink="false">https://www.creators.com/read/rugrats/11/26/425989</guid><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/50/2026/11_21_26_0224afb353bf88f459932557a09354d4.jpg</comiccaster:images></item></channel></rss>

@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-14",
+  "scraped_at": "2026-12-14T09:20:49.599318+00:00",
+  "comics": [
+    {
+      "id": "23119",
+      "date": "2026-12-14",
+      "url": "https://www.thefarside.com/2026/12/14/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F5c424c00cdd20137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/5c424c00cdd20137c56b005056a9545d",
+      "caption": "\u201cEgad! We must find some means of discarding the\nhideous thing!\u201d",
+      "title": "\u201cEgad! We must find some means of discarding the\nhideous ..."
+    },
+    {
+      "id": "23120",
+      "date": "2026-12-14",
+      "url": "https://www.thefarside.com/2026/12/14/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Ff7d8fb10e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/f7d8fb10e85a0137cedf005056a9545d",
+      "caption": "What really happened to Tinkerbell",
+      "title": "What really happened to Tinkerbell"
+    },
+    {
+      "id": "23121",
+      "date": "2026-12-14",
+      "url": "https://www.thefarside.com/2026/12/14/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F2d462b70ea260137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/2d462b70ea260137cfba005056a9545d",
+      "caption": "Until God warned him to knock it off, Noah would often try to get a little poker game going with some of the dumb animals.",
+      "title": "Until God warned him to knock it off, Noah would often tr..."
+    },
+    {
+      "id": "23122",
+      "date": "2026-12-14",
+      "url": "https://www.thefarside.com/2026/12/14/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Feb9f9650cdd20137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/eb9f9650cdd20137c56b005056a9545d",
+      "caption": "\u201cThis is the place, all right \u2026 and it looks like it\u2019s been stuck on \u2018Don\u2019t Walk\u2019 for some time.\u201d",
+      "title": "\u201cThis is the place, all right \u2026 and it looks like it\u2019s be..."
+    },
+    {
+      "id": "23123",
+      "date": "2026-12-14",
+      "url": "https://www.thefarside.com/2026/12/14/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F10c31540df100137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/10c31540df100137cbaf005056a9545d",
+      "caption": "\u201cOh, and here\u2019s Luanne now. ... Bobby just got sheared today, Luanne.\u201d",
+      "title": "\u201cOh, and here\u2019s Luanne now"
+    }
+  ]
+}
