@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-15",
+  "scraped_at": "2026-12-15T09:20:44.031287+00:00",
+  "comics": [
+    {
+      "id": "23124",
+      "date": "2026-12-15",
+      "url": "https://www.thefarside.com/2026/12/15/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fb397ad10fa840137d52f005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/b397ad10fa840137d52f005056a9545d",
+      "caption": "\u201cOkay, let\u2019s see \u2026 that\u2019s a curse on you, a curse on you, and a curse on you.\u201d",
+      "title": "\u201cOkay, let\u2019s see \u2026 that\u2019s a curse on you, a curse on you,..."
+    },
+    {
+      "id": "23125",
+      "date": "2026-12-15",
+      "url": "https://www.thefarside.com/2026/12/15/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa6ad1be0df0f0137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a6ad1be0df0f0137cbaf005056a9545d",
+      "caption": "\u201cLouise! C\u2019mon over here. ... I think we got some bug spreading through the store.\u201d",
+      "title": "\u201cLouise! C\u2019mon over here"
+    },
+    {
+      "id": "23126",
+      "date": "2026-12-15",
+      "url": "https://www.thefarside.com/2026/12/15/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fca342bc0e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ca342bc0e85a0137cedf005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23126"
+    },
+    {
+      "id": "23127",
+      "date": "2026-12-15",
+      "url": "https://www.thefarside.com/2026/12/15/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F8bf6e990fa850137d52f005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/8bf6e990fa850137d52f005056a9545d",
+      "caption": "Perspectives in nature we rarely enjoy",
+      "title": "Perspectives in nature we rarely enjoy"
+    },
+    {
+      "id": "23128",
+      "date": "2026-12-15",
+      "url": "https://www.thefarside.com/2026/12/15/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa8b78050cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a8b78050cdd30137c56b005056a9545d",
+      "caption": "\u201cWe better eat it \u2026 or we\u2019ll get that old lecture again about the birds starving in Asia.\u201d",
+      "title": "\u201cWe better eat it \u2026 or we\u2019ll get that old lecture again a..."
+    }
+  ]
+}
