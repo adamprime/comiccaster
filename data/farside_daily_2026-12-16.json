@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-16",
+  "scraped_at": "2026-12-16T09:20:50.967796+00:00",
+  "comics": [
+    {
+      "id": "23129",
+      "date": "2026-12-16",
+      "url": "https://www.thefarside.com/2026/12/16/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fd6b1e2a0e9ee0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/d6b1e2a0e9ee0137cf93005056a9545d",
+      "caption": "\u201cOkay, time for lunch. \u2026 And Dwayne here will be dismissing you by row number, since he\u2019s the alpha wolf today.\u201d",
+      "title": "\u201cOkay, time for lunch"
+    },
+    {
+      "id": "23130",
+      "date": "2026-12-16",
+      "url": "https://www.thefarside.com/2026/12/16/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F519a3d70e85c0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/519a3d70e85c0137cedf005056a9545d",
+      "caption": "\u201cWait, wait, wait\u2014I\u2019m confused. ... Bob, you\u2019re the one who\u2019s claiming your Siamese twin, Frank, changes into a werewolf every full moon?\u201d",
+      "title": "\u201cWait, wait, wait\u2014I\u2019m confused"
+    },
+    {
+      "id": "23131",
+      "date": "2026-12-16",
+      "url": "https://www.thefarside.com/2026/12/16/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F5fd734b0e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/5fd734b0e85a0137cedf005056a9545d",
+      "caption": "\u201cWell, what d\u2019ya know! \u2026 I\u2019m a follower, too!\u201d",
+      "title": "\u201cWell, what d\u2019ya know! \u2026 I\u2019m a follower, too!\u201d"
+    },
+    {
+      "id": "23132",
+      "date": "2026-12-16",
+      "url": "https://www.thefarside.com/2026/12/16/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fdc390910e4850137cda5005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/dc390910e4850137cda5005056a9545d",
+      "caption": "\u201cSo! \u2026 Let\u2019s do this again real soon.\u201d",
+      "title": "\u201cSo! \u2026 Let\u2019s do this again real soon"
+    },
+    {
+      "id": "23133",
+      "date": "2026-12-16",
+      "url": "https://www.thefarside.com/2026/12/16/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F85bb6210e3ad0137cd49005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/85bb6210e3ad0137cd49005056a9545d",
+      "caption": "Wendall Zurkowitz: slave to the waffle light",
+      "title": "Wendall Zurkowitz: slave to the waffle light"
+    }
+  ]
+}
