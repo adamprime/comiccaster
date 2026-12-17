@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-17",
+  "scraped_at": "2026-12-17T09:20:43.699096+00:00",
+  "comics": [
+    {
+      "id": "23134",
+      "date": "2026-12-17",
+      "url": "https://www.thefarside.com/2026/12/17/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fb9847840e85a0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/b9847840e85a0137cedf005056a9545d",
+      "caption": "\u201cDon\u2019t make any erratic movements, Miss Halloway. \u2026  Not only is the truculent nature of this species amply documented, but, as you can discern for yourself, the little suckers can really jump.\u201d",
+      "title": "\u201cDon\u2019t make any erratic movements, Miss Halloway"
+    },
+    {
+      "id": "23135",
+      "date": "2026-12-17",
+      "url": "https://www.thefarside.com/2026/12/17/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F03a8d6e0e6f80137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/03a8d6e0e6f80137ce50005056a9545d",
+      "caption": "\u201cCoast, Dad, coast!\u201d",
+      "title": "\u201cCoast, Dad, coast!\u201d"
+    },
+    {
+      "id": "23136",
+      "date": "2026-12-17",
+      "url": "https://www.thefarside.com/2026/12/17/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F7db218c0e92f0137cf47005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/7db218c0e92f0137cf47005056a9545d",
+      "caption": "Common rumper stickers of the Old West",
+      "title": "Common rumper stickers of the Old West"
+    },
+    {
+      "id": "23137",
+      "date": "2026-12-17",
+      "url": "https://www.thefarside.com/2026/12/17/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fdf4504d0e4790137cd9d005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/df4504d0e4790137cd9d005056a9545d",
+      "caption": "One day, Irwin knew, he was just going to have to push\n that big button.",
+      "title": "One day, Irwin knew, he was just going to have to push\n t..."
+    },
+    {
+      "id": "23138",
+      "date": "2026-12-17",
+      "url": "https://www.thefarside.com/2026/12/17/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa2609b30df0f0137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a2609b30df0f0137cbaf005056a9545d",
+      "caption": "\u201cMom! Theron\u2019s dried his bed again.\u201d",
+      "title": "\u201cMom! Theron\u2019s dried his bed again"
+    }
+  ]
+}
