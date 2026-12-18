@@ -8,6 +8,14 @@
     "category": "political"
   },
   {
+    "name": "Two Party Opera",
+    "slug": "two-party-opera",
+    "image_url": "https://featureassets.gocomics.com/assets/8644ccf0dd04013fd930005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/two-party-opera/2026/12/18",
+    "category": "political"
+  },
+  {
     "name": "Ted Rall",
     "slug": "ted-rall",
     "image_url": "https://featureassets.gocomics.com/assets/2dd9f210d6fb013fd7f9005056a9545d?optimizer=image&width=2800&quality=85",
@@ -21,6 +29,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/c635af10dc8e013fd91a005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/robert-ariail/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Rob Rogers",
+    "slug": "robrogers",
+    "image_url": "https://featureassets.gocomics.com/assets/5e764370dd32013fd93d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/robrogers/2026/12/18",
     "category": "political"
   },
   {
@@ -40,11 +56,35 @@
     "category": "political"
   },
   {
+    "name": "Matt Davies",
+    "slug": "mattdavies",
+    "image_url": "https://featureassets.gocomics.com/assets/2d30b9b0dd32013fd93d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/mattdavies/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Matt Wuerker",
+    "slug": "mattwuerker",
+    "image_url": "https://featureassets.gocomics.com/assets/943f1030dd2e013fd93b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/mattwuerker/2026/12/18",
+    "category": "political"
+  },
+  {
     "name": "Michael Ramirez",
     "slug": "michaelramirez",
     "image_url": "https://featureassets.gocomics.com/assets/85c57fc0dc7c013fd912005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/michaelramirez/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Lisa Benson",
+    "slug": "lisabenson",
+    "image_url": "https://featureassets.gocomics.com/assets/529aff80dd2f013fd93c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/lisabenson/2026/12/18",
     "category": "political"
   },
   {
@@ -61,6 +101,22 @@
     "image_url": "https://featureassets.gocomics.com/assets/942aa290dc66013fd909005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/joey-weatherford/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Stahler",
+    "slug": "jeffstahler",
+    "image_url": "https://featureassets.gocomics.com/assets/85cb1bb0dd2e013fd93b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/jeffstahler/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Gary Varvel",
+    "slug": "garyvarvel",
+    "image_url": "https://featureassets.gocomics.com/assets/bc7c7190dcf1013fd92e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/garyvarvel/2026/12/18",
     "category": "political"
   },
   {
@@ -925,6 +981,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/6a8a1af097cd013d817d005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/funky-winkerbean/2026/12/18",
+    "category": "daily"
+  },
+  {
+    "name": "Frog Applause",
+    "slug": "frogapplause",
+    "image_url": "https://featureassets.gocomics.com/assets/e11f7e00dcfb013fd92f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/frogapplause/2026/12/18",
     "category": "daily"
   },
   {
@@ -1808,6 +1872,14 @@
     "category": "daily"
   },
   {
+    "name": "Tavicat",
+    "slug": "tavicat",
+    "image_url": "https://featureassets.gocomics.com/assets/3c0d70d0dcfc013fd92f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/tavicat/2026/12/18",
+    "category": "daily"
+  },
+  {
     "name": "Tarzan",
     "slug": "tarzan",
     "image_url": "https://featureassets.gocomics.com/assets/67dd2ea00e7601312708001dd8b71c47?optimizer=image&width=2800&quality=85",
@@ -1869,6 +1941,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/3a7f1490d4b3013fd75c005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/speedbump/2026/12/18",
+    "category": "daily"
+  },
+  {
+    "name": "Snow Sez",
+    "slug": "snow-sez",
+    "image_url": "https://featureassets.gocomics.com/assets/1302b640dd24013fd936005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/snow-sez/2026/12/18",
     "category": "daily"
   },
   {
