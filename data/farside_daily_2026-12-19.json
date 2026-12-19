@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-19",
+  "scraped_at": "2026-12-19T09:21:59.003488+00:00",
+  "comics": [
+    {
+      "id": "23144",
+      "date": "2026-12-19",
+      "url": "https://www.thefarside.com/2026/12/19/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F96931760e92d0137cf47005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/96931760e92d0137cf47005056a9545d",
+      "caption": "\u201cBad guy comin\u2019 in, Arnie! \u2026 Minor key!\u201d",
+      "title": "\u201cBad guy comin\u2019 in, Arnie! \u2026 Minor key!\u201d"
+    },
+    {
+      "id": "23145",
+      "date": "2026-12-19",
+      "url": "https://www.thefarside.com/2026/12/19/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F6aa2bcc0cdd60137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/6aa2bcc0cdd60137c56b005056a9545d",
+      "caption": "Never, never do this.",
+      "title": "Never, never do this"
+    }
+  ]
+}
