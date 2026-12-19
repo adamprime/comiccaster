@@ -88,6 +88,14 @@
     "category": "political"
   },
   {
+    "name": "Lalo Alcaraz",
+    "slug": "laloalcaraz",
+    "image_url": "https://featureassets.gocomics.com/assets/aa954d50dd64013fd953005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/laloalcaraz/2026/12/18",
+    "category": "political"
+  },
+  {
     "name": "John Deering",
     "slug": "johndeering",
     "image_url": "https://featureassets.gocomics.com/assets/c9941eb0dc96013fd91f005056a9545d?optimizer=image&width=2800&quality=85",
@@ -109,6 +117,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/85cb1bb0dd2e013fd93b005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/jeffstahler/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Jack Ohman",
+    "slug": "jackohman",
+    "image_url": "https://featureassets.gocomics.com/assets/da17a820dd50013fd949005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/jackohman/2026/12/18",
     "category": "political"
   },
   {
@@ -149,6 +165,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/368c0030dca9013fd927005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-18",
     "url": "https://www.gocomics.com/claybennett/2026/12/18",
+    "category": "political"
+  },
+  {
+    "name": "Chris Britt",
+    "slug": "chrisbritt",
+    "image_url": "https://featureassets.gocomics.com/assets/3ed5e410dd56013fd94c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-18",
+    "url": "https://www.gocomics.com/chrisbritt/2026/12/18",
     "category": "political"
   },
   {
