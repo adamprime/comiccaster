@@ -1200,6 +1200,14 @@
     "category": "daily"
   },
   {
+    "name": "Maria s Day",
+    "slug": "marias-day",
+    "image_url": "https://featureassets.gocomics.com/assets/10f98730deb8013fd96d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-20",
+    "url": "https://www.gocomics.com/marias-day/2026/12/20",
+    "category": "daily"
+  },
+  {
     "name": "Lug Nuts",
     "slug": "lug-nuts",
     "image_url": "https://featureassets.gocomics.com/assets/6fd1f200950b013fc9e3005056a9545d?optimizer=image&width=2800&quality=85",
@@ -1389,6 +1397,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/03c90390c5d9013fd49a005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-20",
     "url": "https://www.gocomics.com/workingitout/2026/12/20",
+    "category": "daily"
+  },
+  {
+    "name": "Working Daze",
+    "slug": "working-daze",
+    "image_url": "https://featureassets.gocomics.com/assets/57cf6ed0deb8013fd96d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-20",
+    "url": "https://www.gocomics.com/working-daze/2026/12/20",
     "category": "daily"
   },
   {
