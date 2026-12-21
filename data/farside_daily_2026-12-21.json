@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-21",
+  "scraped_at": "2026-12-21T09:21:41.452059+00:00",
+  "comics": [
+    {
+      "id": "23148",
+      "date": "2026-12-21",
+      "url": "https://www.thefarside.com/2026/12/21/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F758350e0e9ef0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/758350e0e9ef0137cf93005056a9545d",
+      "caption": "Classic conversation stoppers",
+      "title": "Classic conversation stoppers"
+    },
+    {
+      "id": "23149",
+      "date": "2026-12-21",
+      "url": "https://www.thefarside.com/2026/12/21/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F36587e30e3af0137cd49005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/36587e30e3af0137cd49005056a9545d",
+      "caption": "Just as Dale entered the clearing and discovered, standing together, the Loch Ness monster, Bigfoot, and Jackie Onassis, his camera jammed.",
+      "title": "Just as Dale entered the clearing and discovered, standin..."
+    },
+    {
+      "id": "23150",
+      "date": "2026-12-21",
+      "url": "https://www.thefarside.com/2026/12/21/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F882ce0d0963101395e72005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/882ce0d0963101395e72005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23150"
+    },
+    {
+      "id": "23151",
+      "date": "2026-12-21",
+      "url": "https://www.thefarside.com/2026/12/21/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F922557c0df110137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/922557c0df110137cbaf005056a9545d",
+      "caption": "Amoeba conventions",
+      "title": "Amoeba conventions"
+    },
+    {
+      "id": "23152",
+      "date": "2026-12-21",
+      "url": "https://www.thefarside.com/2026/12/21/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F66e04530df110137cbaf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/66e04530df110137cbaf005056a9545d",
+      "caption": "\u201cIt\u2019s \u2018Them,\u2019 gentlemen.\u201d",
+      "title": "\u201cIt\u2019s \u2018Them,\u2019 gentlemen"
+    }
+  ]
+}
