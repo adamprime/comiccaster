@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-22",
+  "scraped_at": "2026-12-22T09:21:56.839147+00:00",
+  "comics": [
+    {
+      "id": "23153",
+      "date": "2026-12-22",
+      "url": "https://www.thefarside.com/2026/12/22/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa6351120d7410137c8a6005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a6351120d7410137c8a6005056a9545d",
+      "caption": "\u201c My reflection? Look at yours , Randy. \u2026 You look like some big, fat swamp thing.\u201d",
+      "title": "\u201c My reflection? Look at yours , Randy"
+    },
+    {
+      "id": "23154",
+      "date": "2026-12-22",
+      "url": "https://www.thefarside.com/2026/12/22/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F41d83640e3af0137cd49005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/41d83640e3af0137cd49005056a9545d",
+      "caption": "\u201cYes, yes, I know that, Sidney\u2014 every body knows that! \u2026 But look: Four wrongs squared, minus two wrongs to the fourth power, divided by this formula, do make a right.\u201d",
+      "title": "\u201cYes, yes, I know that, Sidney\u2014 every body knows that! \u2026 ..."
+    },
+    {
+      "id": "23155",
+      "date": "2026-12-22",
+      "url": "https://www.thefarside.com/2026/12/22/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fb2f094a0ea240137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/b2f094a0ea240137cfba005056a9545d",
+      "caption": "\u201cHey! You don\u2019t tell me what makes \u2019er tick! I know what makes \u2019er tick, sonny boy!\u201d",
+      "title": "\u201cHey! You don\u2019t tell me what makes \u2019er tick! I know what ..."
+    },
+    {
+      "id": "23156",
+      "date": "2026-12-22",
+      "url": "https://www.thefarside.com/2026/12/22/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F68741f90cdd40137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/68741f90cdd40137c56b005056a9545d",
+      "caption": "\u201cKnock, knock, knock \u2026 ding-dong, ding-dong \u2026 anybody home? \u2026 knock, knock, knock \u2026 \u201d",
+      "title": "\u201cKnock, knock, knock \u2026 ding-dong, ding-dong \u2026 anybody hom..."
+    },
+    {
+      "id": "23157",
+      "date": "2026-12-22",
+      "url": "https://www.thefarside.com/2026/12/22/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F92928650e4780137cd9d005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/92928650e4780137cd9d005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23157"
+    }
+  ]
+}
