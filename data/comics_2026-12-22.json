@@ -32,6 +32,14 @@
     "category": "political"
   },
   {
+    "name": "M2 Bulls",
+    "slug": "m2bulls",
+    "image_url": "https://featureassets.gocomics.com/assets/77923fc0e015013fd9b8005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-22",
+    "url": "https://www.gocomics.com/m2bulls/2026/12/22",
+    "category": "political"
+  },
+  {
     "name": "Kevin Kallaugher",
     "slug": "kal",
     "image_url": "https://featureassets.gocomics.com/assets/3a79fad0dd5c013fd950005056a9545d?optimizer=image&width=2800&quality=85",
@@ -56,11 +64,27 @@
     "category": "political"
   },
   {
+    "name": "Joe Heller",
+    "slug": "joe-heller",
+    "image_url": "https://featureassets.gocomics.com/assets/73b82220e05d013fd9c6005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-22",
+    "url": "https://www.gocomics.com/joe-heller/2026/12/22",
+    "category": "political"
+  },
+  {
     "name": "Jeff Stahler",
     "slug": "jeffstahler",
     "image_url": "https://featureassets.gocomics.com/assets/6dc6d0a0dfaa013fd999005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-22",
     "url": "https://www.gocomics.com/jeffstahler/2026/12/22",
+    "category": "political"
+  },
+  {
+    "name": "Henry Payne",
+    "slug": "henrypayne",
+    "image_url": "https://featureassets.gocomics.com/assets/e35f5c00e04c013fd9bf005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-22",
+    "url": "https://www.gocomics.com/henrypayne/2026/12/22",
     "category": "political"
   },
   {
@@ -1765,6 +1789,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/1acefa70d64d013fd7d3005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-22",
     "url": "https://www.gocomics.com/texts-from-mittens/2026/12/22",
+    "category": "daily"
+  },
+  {
+    "name": "Tavicat",
+    "slug": "tavicat",
+    "image_url": "https://featureassets.gocomics.com/assets/49b8ada0e017013fd9b9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-22",
+    "url": "https://www.gocomics.com/tavicat/2026/12/22",
     "category": "daily"
   },
   {
