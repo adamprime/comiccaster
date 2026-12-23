@@ -64,6 +64,14 @@
     "category": "political"
   },
   {
+    "name": "Drew Sheneman",
+    "slug": "drewsheneman",
+    "image_url": "https://featureassets.gocomics.com/assets/88a3bd60e125013fda04005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-23",
+    "url": "https://www.gocomics.com/drewsheneman/2026/12/23",
+    "category": "political"
+  },
+  {
     "name": "Doonesbury",
     "slug": "doonesbury",
     "image_url": "https://featureassets.gocomics.com/assets/4ab73000dad5013fd8a3005056a9545d?optimizer=image&width=2800&quality=85",
@@ -893,6 +901,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/747f2f8097cd013d817d005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-23",
     "url": "https://www.gocomics.com/funky-winkerbean/2026/12/23",
+    "category": "daily"
+  },
+  {
+    "name": "Frog Applause",
+    "slug": "frogapplause",
+    "image_url": "https://featureassets.gocomics.com/assets/60821a70e0df013fd9f4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-23",
+    "url": "https://www.gocomics.com/frogapplause/2026/12/23",
     "category": "daily"
   },
   {
