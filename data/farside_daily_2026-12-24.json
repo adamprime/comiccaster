@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-24",
+  "scraped_at": "2026-12-24T09:22:59.276479+00:00",
+  "comics": [
+    {
+      "id": "23163",
+      "date": "2026-12-24",
+      "url": "https://www.thefarside.com/2026/12/24/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F0d82d1d0cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/0d82d1d0cdd30137c56b005056a9545d",
+      "caption": "\u201cGet ready! He\u2019s put the rubber ducky down and now he\u2019s reaching for the bar of soap!\u201d",
+      "title": "\u201cGet ready! He\u2019s put the rubber ducky down and now he\u2019s r..."
+    },
+    {
+      "id": "23164",
+      "date": "2026-12-24",
+      "url": "https://www.thefarside.com/2026/12/24/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa5e7ca40e85b0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a5e7ca40e85b0137cedf005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23164"
+    },
+    {
+      "id": "23165",
+      "date": "2026-12-24",
+      "url": "https://www.thefarside.com/2026/12/24/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F677dd2b0e4860137cda5005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/677dd2b0e4860137cda5005056a9545d",
+      "caption": "\u201cOkay, when I say \u2018draw,\u2019 we draw. \u2026 Ready? \u2026 One, two, three\u2014STRAW! \u2026 Okay, just checkin\u2019 your ears. \u2026 One, two, three\u2014CLAW! \u2026 Okay, DRAWbridge! \u2026\u201d",
+      "title": "\u201cOkay, when I say \u2018draw,\u2019 we draw"
+    },
+    {
+      "id": "23166",
+      "date": "2026-12-24",
+      "url": "https://www.thefarside.com/2026/12/24/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F88a7c840d7410137c8a6005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/88a7c840d7410137c8a6005056a9545d",
+      "caption": "\u201cBoy, there\u2019s sure a lot of sharks around here, aren\u2019t there? \u2026 Circling and circling. \u2026 THERE GOES ANOTHER ONE! \u2026 Killers of the sea \u2026 yes siree \u2026\u201d",
+      "title": "\u201cBoy, there\u2019s sure a lot of sharks around here, aren\u2019t th..."
+    },
+    {
+      "id": "23167",
+      "date": "2026-12-24",
+      "url": "https://www.thefarside.com/2026/12/24/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F21a67860e85c0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/21a67860e85c0137cedf005056a9545d",
+      "caption": "And then Al realized his problems were much bigger than just a smashed truck.",
+      "title": "And then Al realized his problems were much bigger than j..."
+    }
+  ]
+}
