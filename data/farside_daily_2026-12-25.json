@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-25",
+  "scraped_at": "2026-12-25T09:24:26.941993+00:00",
+  "comics": [
+    {
+      "id": "23168",
+      "date": "2026-12-25",
+      "url": "https://www.thefarside.com/2026/12/25/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fab4f0a80cdd40137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ab4f0a80cdd40137c56b005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23168"
+    },
+    {
+      "id": "23169",
+      "date": "2026-12-25",
+      "url": "https://www.thefarside.com/2026/12/25/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F3a3f71f0a61b01396268005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/3a3f71f0a61b01396268005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23169"
+    },
+    {
+      "id": "23170",
+      "date": "2026-12-25",
+      "url": "https://www.thefarside.com/2026/12/25/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa9470cb0cdd50137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a9470cb0cdd50137c56b005056a9545d",
+      "caption": "\u201cHello, I\u2019m Clarence Jones from Bill\u2019s office and \u2026\nOh! Hey! Mistletoe!\u201d",
+      "title": "\u201cHello, I\u2019m Clarence Jones from Bill\u2019s office and \u2026\nOh! H..."
+    },
+    {
+      "id": "23171",
+      "date": "2026-12-25",
+      "url": "https://www.thefarside.com/2026/12/25/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa57deca0e9ee0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a57deca0e9ee0137cf93005056a9545d",
+      "caption": "Santa arrives in the New World.",
+      "title": "Santa arrives in the New World"
+    },
+    {
+      "id": "23172",
+      "date": "2026-12-25",
+      "url": "https://www.thefarside.com/2026/12/25/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F535a5e40ea250137cfba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/535a5e40ea250137cfba005056a9545d",
+      "caption": "Mexico City, Christmas morning, 1837: Santa Anna\u2019s son, Juan, receives the original Davy Crockett hat.",
+      "title": "Mexico City, Christmas morning, 1837: Santa Anna\u2019s son, J..."
+    }
+  ]
+}
