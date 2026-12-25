@@ -32,6 +32,14 @@
     "category": "political"
   },
   {
+    "name": "Joe Heller",
+    "slug": "joe-heller",
+    "image_url": "https://featureassets.gocomics.com/assets/ee3a5320e2a3013fda34005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-25",
+    "url": "https://www.gocomics.com/joe-heller/2026/12/25",
+    "category": "political"
+  },
+  {
     "name": "Doonesbury",
     "slug": "doonesbury",
     "image_url": "https://featureassets.gocomics.com/assets/4e6c4c80dad5013fd8a3005056a9545d?optimizer=image&width=2800&quality=85",
@@ -976,6 +984,14 @@
     "category": "daily"
   },
   {
+    "name": "Endtown",
+    "slug": "endtown",
+    "image_url": "https://featureassets.gocomics.com/assets/0b159590e27c013fda32005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-25",
+    "url": "https://www.gocomics.com/endtown/2026/12/25",
+    "category": "daily"
+  },
+  {
     "name": "The Elderberries",
     "slug": "theelderberries",
     "image_url": "https://featureassets.gocomics.com/assets/439235e07907012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
@@ -1733,6 +1749,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/2095e650d64d013fd7d3005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-25",
     "url": "https://www.gocomics.com/texts-from-mittens/2026/12/25",
+    "category": "daily"
+  },
+  {
+    "name": "Tavicat",
+    "slug": "tavicat",
+    "image_url": "https://featureassets.gocomics.com/assets/c65b3750e284013fda33005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-25",
+    "url": "https://www.gocomics.com/tavicat/2026/12/25",
     "category": "daily"
   },
   {

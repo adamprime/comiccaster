@@ -16,6 +16,14 @@
     "category": "political"
   },
   {
+    "name": "Steve Breen",
+    "slug": "stevebreen",
+    "image_url": "https://featureassets.gocomics.com/assets/c9c38750e20d013fda26005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-24",
+    "url": "https://www.gocomics.com/stevebreen/2026/12/24",
+    "category": "political"
+  },
+  {
     "name": "Mike Luckovich",
     "slug": "mikeluckovich",
     "image_url": "https://featureassets.gocomics.com/assets/f9a85090e093013fd9e4005056a9545d?optimizer=image&width=2800&quality=85",
@@ -85,6 +93,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/d3313dd0e157013fda10005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-24",
     "url": "https://www.gocomics.com/claybennett/2026/12/24",
+    "category": "political"
+  },
+  {
+    "name": "Chris Britt",
+    "slug": "chrisbritt",
+    "image_url": "https://featureassets.gocomics.com/assets/d4fde410e258013fda2f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-24",
+    "url": "https://www.gocomics.com/chrisbritt/2026/12/24",
     "category": "political"
   },
   {
