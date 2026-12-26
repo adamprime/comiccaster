@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-26",
+  "scraped_at": "2026-12-26T09:21:53.032002+00:00",
+  "comics": [
+    {
+      "id": "23173",
+      "date": "2026-12-26",
+      "url": "https://www.thefarside.com/2026/12/26/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F5c9b23d0d7400137c8a6005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/5c9b23d0d7400137c8a6005056a9545d",
+      "caption": "\u201cWell, look who\u2019s here. \u2026 God\u2019s gift to warthogs.\u201d",
+      "title": "\u201cWell, look who\u2019s here"
+    },
+    {
+      "id": "23174",
+      "date": "2026-12-26",
+      "url": "https://www.thefarside.com/2026/12/26/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F42b5fa60d8ba0137c959005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/42b5fa60d8ba0137c959005056a9545d",
+      "caption": "\u201cOkay, Wellington. I\u2019m comfortable with my grip if you are. \u2026 Have you made a wish?\u201d",
+      "title": "\u201cOkay, Wellington"
+    }
+  ]
+}
