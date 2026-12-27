@@ -1,0 +1,24 @@
+{
+  "target_date": "2026-12-27",
+  "scraped_at": "2026-12-27T09:17:46.484167+00:00",
+  "comics": [
+    {
+      "id": "23175",
+      "date": "2026-12-27",
+      "url": "https://www.thefarside.com/2026/12/27/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fe2d7b3b0027e0138d7ba005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/e2d7b3b0027e0138d7ba005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23175"
+    },
+    {
+      "id": "23176",
+      "date": "2026-12-27",
+      "url": "https://www.thefarside.com/2026/12/27/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fee432a8b58c311ea8bf6005056a9",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/ee432a8b58c311ea8bf6005056a9",
+      "caption": "",
+      "title": "The Far Side #23176"
+    }
+  ]
+}
