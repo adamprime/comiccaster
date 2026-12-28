@@ -8,11 +8,27 @@
     "category": "political"
   },
   {
+    "name": "Ted Rall",
+    "slug": "ted-rall",
+    "image_url": "https://featureassets.gocomics.com/assets/5e4a86b0e50e013fda6f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/ted-rall/2026/12/28",
+    "category": "political"
+  },
+  {
     "name": "Bill Bramhall",
     "slug": "bill-bramhall",
     "image_url": "https://featureassets.gocomics.com/assets/5be3d200e20a013fda25005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-28",
     "url": "https://www.gocomics.com/bill-bramhall/2026/12/28",
+    "category": "political"
+  },
+  {
+    "name": "Nick Anderson",
+    "slug": "nickanderson",
+    "image_url": "https://featureassets.gocomics.com/assets/e01920f0e515013fda74005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/nickanderson/2026/12/28",
     "category": "political"
   },
   {
@@ -24,11 +40,27 @@
     "category": "political"
   },
   {
+    "name": "Joey Weatherford",
+    "slug": "joey-weatherford",
+    "image_url": "https://featureassets.gocomics.com/assets/d3ad4570e4fe013fda68005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/joey-weatherford/2026/12/28",
+    "category": "political"
+  },
+  {
     "name": "Joe Heller",
     "slug": "joe-heller",
     "image_url": "https://featureassets.gocomics.com/assets/2de89fa0e462013fda57005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-28",
     "url": "https://www.gocomics.com/joe-heller/2026/12/28",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Stahler",
+    "slug": "jeffstahler",
+    "image_url": "https://featureassets.gocomics.com/assets/b470acf0e514013fda73005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/jeffstahler/2026/12/28",
     "category": "political"
   },
   {
@@ -840,6 +872,14 @@
     "category": "daily"
   },
   {
+    "name": "Gaturro",
+    "slug": "gaturro",
+    "image_url": "https://featureassets.gocomics.com/assets/b6d139f0e505013fda6c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/gaturro/2026/12/28",
+    "category": "daily"
+  },
+  {
     "name": "Gasoline Alley",
     "slug": "gasolinealley",
     "image_url": "https://featureassets.gocomics.com/assets/a5bd2c40df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
@@ -1608,6 +1648,14 @@
     "category": "daily"
   },
   {
+    "name": "Lards World Peace Tips",
+    "slug": "lards-world-peace-tips",
+    "image_url": "https://featureassets.gocomics.com/assets/0dc59390e4eb013fda64005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/lards-world-peace-tips/2026/12/28",
+    "category": "daily"
+  },
+  {
     "name": "La Cucaracha",
     "slug": "la-cucaracha-en-espanol",
     "image_url": "https://featureassets.gocomics.com/assets/a3925740e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
@@ -1773,6 +1821,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/29618d40df81013fd987005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-28",
     "url": "https://www.gocomics.com/toomuchcoffeeman/2026/12/28",
+    "category": "daily"
+  },
+  {
+    "name": "Tiny Sepuku",
+    "slug": "tinysepuku",
+    "image_url": "https://featureassets.gocomics.com/assets/4ee6bf00e4d3013fda63005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-28",
+    "url": "https://www.gocomics.com/tinysepuku/2026/12/28",
     "category": "daily"
   },
   {
