@@ -1,5 +1,13 @@
 [
   {
+    "name": "Two Party Opera",
+    "slug": "two-party-opera",
+    "image_url": "https://featureassets.gocomics.com/assets/89c90620e5ab013fda97005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/two-party-opera/2026/12/29",
+    "category": "political"
+  },
+  {
     "name": "Scott Stantis",
     "slug": "scottstantis",
     "image_url": "https://featureassets.gocomics.com/assets/f1ffeab0e577013fda95005056a9545d?optimizer=image&width=2800&quality=85",
@@ -13,6 +21,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/697dc310e533013fda82005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-29",
     "url": "https://www.gocomics.com/robert-ariail/2026/12/29",
+    "category": "political"
+  },
+  {
+    "name": "Rob Rogers",
+    "slug": "robrogers",
+    "image_url": "https://featureassets.gocomics.com/assets/bd9f6520e5d4013fdaa1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/robrogers/2026/12/29",
     "category": "political"
   },
   {
@@ -40,11 +56,35 @@
     "category": "political"
   },
   {
+    "name": "Joey Weatherford",
+    "slug": "joey-weatherford",
+    "image_url": "https://featureassets.gocomics.com/assets/77e1ea60e5d2013fdaa2005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/joey-weatherford/2026/12/29",
+    "category": "political"
+  },
+  {
     "name": "Joe Heller",
     "slug": "joe-heller",
     "image_url": "https://featureassets.gocomics.com/assets/791e53e0e537013fda84005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-29",
     "url": "https://www.gocomics.com/joe-heller/2026/12/29",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Stahler",
+    "slug": "jeffstahler",
+    "image_url": "https://featureassets.gocomics.com/assets/e0f4bc00e5d4013fdaa1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/jeffstahler/2026/12/29",
+    "category": "political"
+  },
+  {
+    "name": "Henry Payne",
+    "slug": "henrypayne",
+    "image_url": "https://featureassets.gocomics.com/assets/16dfebf0e5c8013fda9d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/henrypayne/2026/12/29",
     "category": "political"
   },
   {
@@ -498,7 +538,7 @@
   {
     "name": "Andy Capp",
     "slug": "andycapp",
-    "image_url": "https://featureassets.gocomics.com/assets/adef5930d665013fd7dd005056a9545d?optimizer=image&width=2800&quality=85",
+    "image_url": "https://featureassets.gocomics.com/assets/57dfd4f0e5da013fdaa3005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-29",
     "url": "https://www.gocomics.com/andycapp/2026/12/29",
     "category": "daily"
@@ -837,6 +877,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/245c31409780013d817d005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-29",
     "url": "https://www.gocomics.com/funky-winkerbean/2026/12/29",
+    "category": "daily"
+  },
+  {
+    "name": "Frog Applause",
+    "slug": "frogapplause",
+    "image_url": "https://featureassets.gocomics.com/assets/06202e10e5bc013fda98005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/frogapplause/2026/12/29",
     "category": "daily"
   },
   {
@@ -1453,6 +1501,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/5bb930a0dd45013fd944005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-29",
     "url": "https://www.gocomics.com/lockhorns/2026/12/29",
+    "category": "daily"
+  },
+  {
+    "name": "Little Dog Lost",
+    "slug": "littledoglost",
+    "image_url": "https://featureassets.gocomics.com/assets/091f0f90e5c5013fda9c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-29",
+    "url": "https://www.gocomics.com/littledoglost/2026/12/29",
     "category": "daily"
   },
   {
