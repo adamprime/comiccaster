@@ -16,6 +16,14 @@
     "category": "political"
   },
   {
+    "name": "Matt Davies",
+    "slug": "mattdavies",
+    "image_url": "https://featureassets.gocomics.com/assets/8caea150e6a0013fdade005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-30",
+    "url": "https://www.gocomics.com/mattdavies/2026/12/30",
+    "category": "political"
+  },
+  {
     "name": "Michael Ramirez",
     "slug": "michaelramirez",
     "image_url": "https://featureassets.gocomics.com/assets/4fa2d800e614013fdac0005056a9545d?optimizer=image&width=2800&quality=85",
@@ -61,6 +69,22 @@
     "image_url": "https://featureassets.gocomics.com/assets/98558d00e5fa013fdab5005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-30",
     "url": "https://www.gocomics.com/jeffstahler/2026/12/30",
+    "category": "political"
+  },
+  {
+    "name": "Jeff Danziger",
+    "slug": "jeffdanziger",
+    "image_url": "https://featureassets.gocomics.com/assets/b5408290e6a5013fdae2005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-30",
+    "url": "https://www.gocomics.com/jeffdanziger/2026/12/30",
+    "category": "political"
+  },
+  {
+    "name": "Drew Sheneman",
+    "slug": "drewsheneman",
+    "image_url": "https://featureassets.gocomics.com/assets/b29b1ec0e6a5013fdae2005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-30",
+    "url": "https://www.gocomics.com/drewsheneman/2026/12/30",
     "category": "political"
   },
   {
@@ -797,6 +821,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/1980443059e8013fc2bd005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-30",
     "url": "https://www.gocomics.com/globetrotter/2026/12/30",
+    "category": "daily"
+  },
+  {
+    "name": "Glasbergen Cartoons",
+    "slug": "glasbergen-cartoons",
+    "image_url": "https://featureassets.gocomics.com/assets/78c669b0e67e013fdad0005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-30",
+    "url": "https://www.gocomics.com/glasbergen-cartoons/2026/12/30",
     "category": "daily"
   },
   {
