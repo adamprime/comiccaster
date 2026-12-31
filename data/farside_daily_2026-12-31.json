@@ -1,0 +1,51 @@
+{
+  "target_date": "2026-12-31",
+  "scraped_at": "2026-12-31T09:20:56.227247+00:00",
+  "comics": [
+    {
+      "id": "23192",
+      "date": "2026-12-31",
+      "url": "https://www.thefarside.com/2026/12/31/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F6c2ff940fa850137d52f005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/6c2ff940fa850137d52f005056a9545d",
+      "caption": "\u201cNo way am I going to that party tonight! I won\u2019t know anyone there, which means I\u2019ll be constantly introduced\u2014and you know I never learned how to shake!\u201d",
+      "title": "\u201cNo way am I going to that party tonight! I won\u2019t know an..."
+    },
+    {
+      "id": "23193",
+      "date": "2026-12-31",
+      "url": "https://www.thefarside.com/2026/12/31/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F37047420e6f80137ce50005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/37047420e6f80137ce50005056a9545d",
+      "caption": "The party had been going splendidly\u2014and then Tantor saw\nthe ivory keyboard.",
+      "title": "The party had been going splendidly\u2014and then Tantor saw\nt..."
+    },
+    {
+      "id": "23194",
+      "date": "2026-12-31",
+      "url": "https://www.thefarside.com/2026/12/31/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F5db8ee80cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/5db8ee80cdd30137c56b005056a9545d",
+      "caption": "\u201cGad! Clear the dance floor\u2014here come the Nelsons again.\u201d",
+      "title": "\u201cGad! Clear the dance floor\u2014here come the Nelsons again"
+    },
+    {
+      "id": "23195",
+      "date": "2026-12-31",
+      "url": "https://www.thefarside.com/2026/12/31/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fc691ea80e85b0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/c691ea80e85b0137cedf005056a9545d",
+      "caption": "Where we get calamari blanc",
+      "title": "Where we get calamari blanc"
+    },
+    {
+      "id": "23196",
+      "date": "2026-12-31",
+      "url": "https://www.thefarside.com/2026/12/31/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fcbf595a0d8ba0137c959005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/cbf595a0d8ba0137c959005056a9545d",
+      "caption": "\u201cNo, thank you. It\u2019s a little nutso out there for me right now.\u201d",
+      "title": "\u201cNo, thank you"
+    }
+  ]
+}
