@@ -8,6 +8,14 @@
     "category": "political"
   },
   {
+    "name": "Steve Breen",
+    "slug": "stevebreen",
+    "image_url": "https://featureassets.gocomics.com/assets/6f6b3300e729013fdb0e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-31",
+    "url": "https://www.gocomics.com/stevebreen/2026/12/31",
+    "category": "political"
+  },
+  {
     "name": "Rob Rogers",
     "slug": "robrogers",
     "image_url": "https://featureassets.gocomics.com/assets/3aed6410e6cb013fdaf5005056a9545d?optimizer=image&width=2800&quality=85",
@@ -37,6 +45,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/7c614cc0e6ce013fdaf8005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-31",
     "url": "https://www.gocomics.com/johndeering/2026/12/31",
+    "category": "political"
+  },
+  {
+    "name": "Joey Weatherford",
+    "slug": "joey-weatherford",
+    "image_url": "https://featureassets.gocomics.com/assets/016d92d0e769013fdb17005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-31",
+    "url": "https://www.gocomics.com/joey-weatherford/2026/12/31",
     "category": "political"
   },
   {
@@ -749,6 +765,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/246b96e0e058013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2026-12-31",
     "url": "https://www.gocomics.com/grand-avenue/2026/12/31",
+    "category": "daily"
+  },
+  {
+    "name": "Glasbergen Cartoons",
+    "slug": "glasbergen-cartoons",
+    "image_url": "https://featureassets.gocomics.com/assets/fbbbb300e74f013fdb0f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2026-12-31",
+    "url": "https://www.gocomics.com/glasbergen-cartoons/2026/12/31",
     "category": "daily"
   },
   {
