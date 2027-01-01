@@ -152,6 +152,14 @@
     "category": "daily"
   },
   {
+    "name": "Compu toon",
+    "slug": "compu-toon",
+    "image_url": "https://featureassets.gocomics.com/assets/ed107910e839013fdb3d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-01",
+    "url": "https://www.gocomics.com/compu-toon/2027/01/01",
+    "category": "daily"
+  },
+  {
     "name": "Close to Home",
     "slug": "closetohome",
     "image_url": "https://featureassets.gocomics.com/assets/1fa39960df87013fd988005056a9545d?optimizer=image&width=2800&quality=85",
@@ -757,6 +765,14 @@
     "image_url": "https://featureassets.gocomics.com/assets/efd354b059ea013fc2bd005056a9545d?optimizer=image&width=2800&quality=85",
     "date": "2027-01-01",
     "url": "https://www.gocomics.com/globetrotter/2027/01/01",
+    "category": "daily"
+  },
+  {
+    "name": "Glasbergen Cartoons",
+    "slug": "glasbergen-cartoons",
+    "image_url": "https://featureassets.gocomics.com/assets/ed280000e829013fdb3a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-01",
+    "url": "https://www.gocomics.com/glasbergen-cartoons/2027/01/01",
     "category": "daily"
   },
   {
