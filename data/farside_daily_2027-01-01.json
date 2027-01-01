@@ -1,0 +1,51 @@
+{
+  "target_date": "2027-01-01",
+  "scraped_at": "2027-01-01T09:20:18.364961+00:00",
+  "comics": [
+    {
+      "id": "23197",
+      "date": "2027-01-01",
+      "url": "https://www.thefarside.com/2027/01/01/0",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2Fa2c11570cdd30137c56b005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/a2c11570cdd30137c56b005056a9545d",
+      "caption": "\u201cSo \u2026 come here often?\u201d",
+      "title": "\u201cSo \u2026 come here often?\u201d"
+    },
+    {
+      "id": "23198",
+      "date": "2027-01-01",
+      "url": "https://www.thefarside.com/2027/01/01/1",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F6eb87690e9ee0137cf93005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/6eb87690e9ee0137cf93005056a9545d",
+      "caption": "Henry VIII on the dating scene",
+      "title": "Henry VIII on the dating scene"
+    },
+    {
+      "id": "23199",
+      "date": "2027-01-01",
+      "url": "https://www.thefarside.com/2027/01/01/2",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F38c3b920d0f70137c652005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/38c3b920d0f70137c652005056a9545d",
+      "caption": "",
+      "title": "The Far Side #23199"
+    },
+    {
+      "id": "23200",
+      "date": "2027-01-01",
+      "url": "https://www.thefarside.com/2027/01/01/3",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F6f10cb00e92f0137cf47005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/6f10cb00e92f0137cf47005056a9545d",
+      "caption": "God designs the great white shark.",
+      "title": "God designs the great white shark"
+    },
+    {
+      "id": "23201",
+      "date": "2027-01-01",
+      "url": "https://www.thefarside.com/2027/01/01/4",
+      "image_url": "https://comiccaster.xyz/.netlify/functions/proxy-farside-image?url=https%3A%2F%2Ffeatureassets.amuniversal.com%2Fassets%2F21cea080e85b0137cedf005056a9545d",
+      "original_image_url": "https://featureassets.amuniversal.com/assets/21cea080e85b0137cedf005056a9545d",
+      "caption": "Please do not feed the cartoon bears.",
+      "title": "Please do not feed the cartoon bears"
+    }
+  ]
+}
