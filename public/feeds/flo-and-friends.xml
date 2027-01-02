@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Flo &amp; Friends - Creators</title><link>https://www.creators.com/read/flo-and-friends</link><description>Daily Flo &amp; Friends comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/flo-and-friends.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Fri, 01 Jan 2027 09:21:47 +0000</lastBuildDate><ttl>1440</ttl><item><title>Flo &amp; Friends for Jan 01, 2027</title><link>https://www.creators.com/read/flo-and-friends/01/27/429076</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+<rss xmlns:comiccaster="https://comiccaster.xyz/ns/feed" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Flo &amp; Friends - Creators</title><link>https://www.creators.com/read/flo-and-friends</link><description>Daily Flo &amp; Friends comic strip by Unknown Author from Creators</description><atom:link href="https://comiccaster.xyz/feeds/flo-and-friends.xml" rel="self" type="application/rss+xml"/><category>Creators</category><category>Comic Strips</category><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sat, 02 Jan 2027 09:25:15 +0000</lastBuildDate><ttl>1440</ttl><item><title>Flo &amp; Friends for Jan 02, 2027</title><link>https://www.creators.com/read/flo-and-friends/01/27/429073</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
+&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2027-01-02&lt;/p&gt;
+    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
+        &lt;img src="https://cdn.alphacomedy.com/20/2027/01_02_27_3ad6404be8133fca5d57db23f9d0c99c.jpg" alt="Flo &amp; Friends" style="max-width: 100%; height: auto;" loading="lazy"&gt;
+        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Flo &amp; Friends&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</description><guid isPermaLink="false">https://www.creators.com/read/flo-and-friends/01/27/429073</guid><pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/20/2027/01_02_27_3ad6404be8133fca5d57db23f9d0c99c.jpg</comiccaster:images></item><item><title>Flo &amp; Friends for Jan 01, 2027</title><link>https://www.creators.com/read/flo-and-friends/01/27/429076</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
 &lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2027-01-01&lt;/p&gt;
     &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
         &lt;img src="https://cdn.alphacomedy.com/20/2027/01_01_27_cf0a77058e17c9d3d0f817bfcdbc6e75.jpg" alt="Flo &amp; Friends" style="max-width: 100%; height: auto;" loading="lazy"&gt;
@@ -160,11 +167,4 @@
         &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Flo &amp; Friends&lt;/div&gt;
     &lt;/div&gt;
 &lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/flo-and-friends/12/26/428191</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/20/2026/12_10_26_d89d269fc5421be225df5da293eadcce.jpg</comiccaster:images></item><item><title>Flo &amp; Friends for Dec 09, 2026</title><link>https://www.creators.com/read/flo-and-friends/12/26/428192</link><description>&lt;div class="comic-gallery" style="text-align: center; max-width: 700px; margin: 10px auto;"&gt;
-&lt;p style="margin-bottom: 15px; font-style: italic;"&gt;Comic strip for 2026-12-09&lt;/p&gt;
-    &lt;div class="comic-panel" style="margin: 15px 0;"&gt;
-        &lt;img src="https://cdn.alphacomedy.com/20/2026/12_09_26_47587e5ac7226798fc405e0a94e2cfe7.jpg" alt="Flo &amp; Friends" style="max-width: 100%; height: auto;" loading="lazy"&gt;
-        &lt;div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;"&gt;Flo &amp; Friends&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-</description><guid isPermaLink="false">https://www.creators.com/read/flo-and-friends/12/26/428192</guid><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/20/2026/12_09_26_47587e5ac7226798fc405e0a94e2cfe7.jpg</comiccaster:images></item></channel></rss>
+</description><guid isPermaLink="false">https://www.creators.com/read/flo-and-friends/12/26/428191</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><comiccaster:images>https://cdn.alphacomedy.com/20/2026/12_10_26_d89d269fc5421be225df5da293eadcce.jpg</comiccaster:images></item></channel></rss>

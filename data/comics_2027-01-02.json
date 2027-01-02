@@ -1,0 +1,1754 @@
+[
+  {
+    "name": "Joey Weatherford",
+    "slug": "joey-weatherford",
+    "image_url": "https://featureassets.gocomics.com/assets/ff973f40e768013fdb17005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/joey-weatherford/2027/01/02",
+    "category": "political"
+  },
+  {
+    "name": "Doonesbury",
+    "slug": "doonesbury",
+    "image_url": "https://featureassets.gocomics.com/assets/0c162a70e058013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/doonesbury/2027/01/02",
+    "category": "political"
+  },
+  {
+    "name": "Clay Jones",
+    "slug": "clayjones",
+    "image_url": "https://featureassets.gocomics.com/assets/24475f80e84e013fdb3f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/clayjones/2027/01/02",
+    "category": "political"
+  },
+  {
+    "name": "Clay Bennett",
+    "slug": "claybennett",
+    "image_url": "https://featureassets.gocomics.com/assets/2880fa80e7a1013fdb2c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/claybennett/2027/01/02",
+    "category": "political"
+  },
+  {
+    "name": "Cul De Sac",
+    "slug": "culdesac",
+    "image_url": "https://featureassets.gocomics.com/assets/337dc5c0dd2c013fd93a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/culdesac/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Crumb",
+    "slug": "crumb",
+    "image_url": "https://featureassets.gocomics.com/assets/f26592d0dfa9013fd999005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/crumb/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Crankshaft",
+    "slug": "crankshaft",
+    "image_url": "https://featureassets.gocomics.com/assets/99374610dba6013fd8d9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/crankshaft/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Crabgrass",
+    "slug": "crabgrass",
+    "image_url": "https://featureassets.gocomics.com/assets/9adba950dc97013fd91f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/crabgrass/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Cow Town",
+    "slug": "cowtown",
+    "image_url": "https://featureassets.gocomics.com/assets/c9b2e970e76b013fdb18005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/cowtown/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Cornered",
+    "slug": "cornered",
+    "image_url": "https://featureassets.gocomics.com/assets/e533bf10b44f013fd08f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/cornered/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Compu toon",
+    "slug": "compu-toon",
+    "image_url": "https://featureassets.gocomics.com/assets/821a5190e875013fdb41005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/compu-toon/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Close to Home",
+    "slug": "closetohome",
+    "image_url": "https://featureassets.gocomics.com/assets/213ed860df87013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/closetohome/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Cleats",
+    "slug": "cleats",
+    "image_url": "https://featureassets.gocomics.com/assets/fda4ee5002cb01358e71005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/cleats/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Citizen Dog",
+    "slug": "citizendog",
+    "image_url": "https://featureassets.gocomics.com/assets/c7f420382516102d94d7001438c0f03b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/citizendog/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "C est La Vie",
+    "slug": "cestlavie",
+    "image_url": "https://featureassets.gocomics.com/assets/24668a80cb1b013fd58f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/cestlavie/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Cathy Classics",
+    "slug": "cathy",
+    "image_url": "https://featureassets.gocomics.com/assets/e74275a0cfe8013fd654005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/cathy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Calvin And Hobbes",
+    "slug": "calvinandhobbesespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/f2835a80b432013fd086005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/calvinandhobbesespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Calvin And Hobbes",
+    "slug": "calvinandhobbes",
+    "image_url": "https://featureassets.gocomics.com/assets/d01d2390b432013fd086005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/calvinandhobbes/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Buckles",
+    "slug": "buckles",
+    "image_url": "https://featureassets.gocomics.com/assets/1eaf3230e531013fda81005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/buckles/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Buckets",
+    "slug": "thebuckets",
+    "image_url": "https://featureassets.gocomics.com/assets/b5c584e0e068013fd9cc005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thebuckets/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Broom Hilda",
+    "slug": "broomhilda",
+    "image_url": "https://featureassets.gocomics.com/assets/01a38960e058013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/broomhilda/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Brewster Rockit",
+    "slug": "brewsterrockit",
+    "image_url": "https://featureassets.gocomics.com/assets/42e922c0df86013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/brewsterrockit/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Brevity",
+    "slug": "brevity",
+    "image_url": "https://featureassets.gocomics.com/assets/dc8af9c0dfc6013fd9a7005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/brevity/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Breaking Cat News",
+    "slug": "breaking-cat-news",
+    "image_url": "https://featureassets.gocomics.com/assets/35473580dc97013fd91f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/breaking-cat-news/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bound And Gagged",
+    "slug": "boundandgagged",
+    "image_url": "https://featureassets.gocomics.com/assets/a42f3dc0df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/boundandgagged/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bottom Liners",
+    "slug": "bottomliners",
+    "image_url": "https://featureassets.gocomics.com/assets/f81d01d0e057013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bottomliners/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Born Loser",
+    "slug": "the-born-loser",
+    "image_url": "https://featureassets.gocomics.com/assets/3a1b6f70e108013fd9f8005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/the-born-loser/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Boondocks",
+    "slug": "boondocks",
+    "image_url": "https://featureassets.gocomics.com/assets/e10350405d04012ee3bd00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/boondocks/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bo Nanas",
+    "slug": "bonanas",
+    "image_url": "https://featureassets.gocomics.com/assets/348710505d31012ee3bd00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bonanas/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bob the Squirrel",
+    "slug": "bobthesquirrel",
+    "image_url": "https://featureassets.gocomics.com/assets/a1820ad0e87c013fdb43005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bobthesquirrel/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bloom County",
+    "slug": "bloomcounty",
+    "image_url": "https://featureassets.gocomics.com/assets/e26fcd605cde012ee3bd00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bloomcounty/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Bliss",
+    "slug": "bliss",
+    "image_url": "https://featureassets.gocomics.com/assets/0d85ad70e046013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bliss/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Birdbrains",
+    "slug": "birdbrains",
+    "image_url": "https://featureassets.gocomics.com/assets/bf2a85904f690132ae35005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/birdbrains/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Big Top",
+    "slug": "bigtop",
+    "image_url": "https://featureassets.gocomics.com/assets/f1b5e8605dc3012ee3bf00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bigtop/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Big Picture",
+    "slug": "thebigpicture",
+    "image_url": "https://featureassets.gocomics.com/assets/f84ddc70e877013fdb42005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thebigpicture/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Big Nate",
+    "slug": "bignate",
+    "image_url": "https://featureassets.gocomics.com/assets/4580e8604986013155ed001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bignate/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Betty",
+    "slug": "betty",
+    "image_url": "https://featureassets.gocomics.com/assets/185200b0e046013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/betty/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Mutt And Jeff",
+    "slug": "muttandjeffespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/9a123ca0dd53013fd94b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/muttandjeffespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ben",
+    "slug": "ben",
+    "image_url": "https://featureassets.gocomics.com/assets/dd019da09f34013fcc10005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ben/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Beardo",
+    "slug": "beardo",
+    "image_url": "https://featureassets.gocomics.com/assets/017ada30e893013fdb45005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/beardo/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "B C",
+    "slug": "bc",
+    "image_url": "https://featureassets.gocomics.com/assets/a30e1750dbbb013fd8e1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/bc/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Barney And Clyde",
+    "slug": "barneyandclyde",
+    "image_url": "https://featureassets.gocomics.com/assets/ac124db0e263013fda30005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/barneyandclyde/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Barn",
+    "slug": "thebarn",
+    "image_url": "https://featureassets.gocomics.com/assets/dacc1c10a8d4013fce3b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thebarn/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Barkeater Lake",
+    "slug": "barkeaterlake",
+    "image_url": "https://featureassets.gocomics.com/assets/6307cb50c9fb012fe0b6001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/barkeaterlake/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ballard Street",
+    "slug": "ballardstreet",
+    "image_url": "https://featureassets.gocomics.com/assets/c44e51002f3f102d94d7001438c0f03b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ballardstreet/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Baldo",
+    "slug": "baldoespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/7cd7b210e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/baldoespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Baldo",
+    "slug": "baldo",
+    "image_url": "https://featureassets.gocomics.com/assets/86d3a680df82013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/baldo/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Back to B C",
+    "slug": "back-to-bc",
+    "image_url": "https://featureassets.gocomics.com/assets/b491efd0d572013fd791005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/back-to-bc/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Baby Blues",
+    "slug": "babyblues",
+    "image_url": "https://featureassets.gocomics.com/assets/eeb19940e057013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/babyblues/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Auntie Acid",
+    "slug": "aunty-acid",
+    "image_url": "https://featureassets.gocomics.com/assets/b6a03cf0d1f9013fd6ef005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/aunty-acid/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Arlo And Janis",
+    "slug": "arloandjanis",
+    "image_url": "https://featureassets.gocomics.com/assets/a3c24030dfb8013fd99f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/arloandjanis/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Argyle Sweater",
+    "slug": "theargylesweater",
+    "image_url": "https://featureassets.gocomics.com/assets/fe5943d0e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/theargylesweater/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Annie Sharper",
+    "slug": "annie",
+    "image_url": "https://featureassets.gocomics.com/assets/6e4745c02818012f2fcc00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/annie/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Animal Crackers",
+    "slug": "animalcrackers",
+    "image_url": "https://featureassets.gocomics.com/assets/2840fd10da03013fd86e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/animalcrackers/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Andy Capp",
+    "slug": "andycapp",
+    "image_url": "https://featureassets.gocomics.com/assets/5e5a4c20e5da013fdaa3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/andycapp/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Alley Oop",
+    "slug": "alley-oop",
+    "image_url": "https://featureassets.gocomics.com/assets/43421100dc5d013fd905005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/alley-oop/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Agnes",
+    "slug": "agnes",
+    "image_url": "https://featureassets.gocomics.com/assets/f8abbaa0d064013fd67a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/agnes/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Adult Children",
+    "slug": "adult-children",
+    "image_url": "https://featureassets.gocomics.com/assets/155fe770e3eb013fda4f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/adult-children/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Adam Home",
+    "slug": "adamathome",
+    "image_url": "https://featureassets.gocomics.com/assets/7c1f9b10df82013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/adamathome/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Academia Waltz",
+    "slug": "the-academia-waltz",
+    "image_url": "https://featureassets.gocomics.com/assets/85808c107f17012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/the-academia-waltz/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Aagghhh",
+    "slug": "aaggghhh",
+    "image_url": "https://featureassets.gocomics.com/assets/28f0b310e5df013fdaa3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/aaggghhh/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "9 To 5",
+    "slug": "9to5",
+    "image_url": "https://featureassets.gocomics.com/assets/dbdd7c40e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/9to5/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "9 Chickweed Lane",
+    "slug": "9-chickweed-lane",
+    "image_url": "https://featureassets.gocomics.com/assets/37439560dd2e013fd93b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/9-chickweed-lane/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Junk Drawer",
+    "slug": "junk-drawer",
+    "image_url": "https://featureassets.gocomics.com/assets/7685e500cb12013fd586005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/junk-drawer/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Jumpstart",
+    "slug": "jumpstart",
+    "image_url": "https://featureassets.gocomics.com/assets/42fc1710e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/jumpstart/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Jerry King Comics",
+    "slug": "jerry-king-comics",
+    "image_url": "https://featureassets.gocomics.com/assets/afc53b70e422013fda51005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/jerry-king-comics/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "In The Bleachers",
+    "slug": "inthebleachers",
+    "image_url": "https://featureassets.gocomics.com/assets/352b2760e073013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/inthebleachers/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "In Security",
+    "slug": "in-security",
+    "image_url": "https://featureassets.gocomics.com/assets/cbbc9b40c317013ebad7005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/in-security/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Humble Stumble",
+    "slug": "humble-stumble",
+    "image_url": "https://featureassets.gocomics.com/assets/3fe058007aa5012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/humble-stumble/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Home And Away",
+    "slug": "homeandaway",
+    "image_url": "https://featureassets.gocomics.com/assets/6c60bbc0bfe2012fdd33001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/homeandaway/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Herman",
+    "slug": "herman",
+    "image_url": "https://featureassets.gocomics.com/assets/6a093d00dafc013fd8b7005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/herman/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Herb And Jamaal",
+    "slug": "herbandjamaal",
+    "image_url": "https://featureassets.gocomics.com/assets/66826000dfa1013fd994005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/herbandjamaal/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Healthcliff",
+    "slug": "heathcliffespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/77e72290e076013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/heathcliffespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Healthcliff",
+    "slug": "heathcliff",
+    "image_url": "https://featureassets.gocomics.com/assets/abe5da30e165013fda13005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/heathcliff/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Heart Of The City",
+    "slug": "heartofthecity",
+    "image_url": "https://featureassets.gocomics.com/assets/60af4940dfba013fd9a1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/heartofthecity/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Harley",
+    "slug": "harley",
+    "image_url": "https://featureassets.gocomics.com/assets/fe3a2540e464013fda58005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/harley/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Grizzwells",
+    "slug": "thegrizzwells",
+    "image_url": "https://featureassets.gocomics.com/assets/9f748370e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thegrizzwells/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Gray Matters",
+    "slug": "gray-matters",
+    "image_url": "https://featureassets.gocomics.com/assets/073a91d0e3ab013175b4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gray-matters/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Grand Adventure",
+    "slug": "grand-avenue",
+    "image_url": "https://featureassets.gocomics.com/assets/94615c00e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/grand-avenue/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Glasbergen Cartoons",
+    "slug": "glasbergen-cartoons",
+    "image_url": "https://featureassets.gocomics.com/assets/bc6b44a0e82c013fdb3b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/glasbergen-cartoons/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ginger Meggs",
+    "slug": "gingermeggs-espanol",
+    "image_url": "https://featureassets.gocomics.com/assets/21300d20bfb6012fdd11001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gingermeggs-espanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ginger Meggs",
+    "slug": "gingermeggs",
+    "image_url": "https://featureassets.gocomics.com/assets/4755d8f0dd5c013fd950005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gingermeggs/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Gil Thorp",
+    "slug": "gilthorp",
+    "image_url": "https://featureassets.gocomics.com/assets/1e80c430daea013fd8ae005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gilthorp/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Get Fuzzy",
+    "slug": "getfuzzy",
+    "image_url": "https://featureassets.gocomics.com/assets/b4640b20e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/getfuzzy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Geech",
+    "slug": "geech",
+    "image_url": "https://featureassets.gocomics.com/assets/a34f89f0781c012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/geech/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Gaturro",
+    "slug": "gaturro",
+    "image_url": "https://featureassets.gocomics.com/assets/bf2c2a30e505013fda6c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gaturro/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Gasoline Alley",
+    "slug": "gasolinealley",
+    "image_url": "https://featureassets.gocomics.com/assets/acd69630df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/gasolinealley/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Garfield",
+    "slug": "garfieldespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/a1efa4d0e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/garfieldespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Garfield",
+    "slug": "garfield",
+    "image_url": "https://featureassets.gocomics.com/assets/05570d70d62b013fd7bf005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/garfield/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Fusco Brothers",
+    "slug": "thefuscobrothers",
+    "image_url": "https://featureassets.gocomics.com/assets/9add0390df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thefuscobrothers/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Funky Winkerbean",
+    "slug": "funky-winkerbean",
+    "image_url": "https://featureassets.gocomics.com/assets/29aa9c409780013d817d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/funky-winkerbean/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Frog Applause",
+    "slug": "frogapplause",
+    "image_url": "https://featureassets.gocomics.com/assets/81b27820e89b013fdb47005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/frogapplause/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Freshly Squeezed",
+    "slug": "freshlysqueezed",
+    "image_url": "https://featureassets.gocomics.com/assets/b4a417403aa40132a733005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/freshlysqueezed/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Free Range",
+    "slug": "freerange",
+    "image_url": "https://featureassets.gocomics.com/assets/4e9c5870d67d013fd7e4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/freerange/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Fred Basset",
+    "slug": "fredbassetespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/b05ebcc0ce35012e2f9100163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/fredbassetespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Fred Basset",
+    "slug": "fredbasset",
+    "image_url": "https://featureassets.gocomics.com/assets/6a8529e0e073013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/fredbasset/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Frazz",
+    "slug": "frazz",
+    "image_url": "https://featureassets.gocomics.com/assets/1dc97ca0e058013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/frazz/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Frank And Ernest",
+    "slug": "frank-and-ernest",
+    "image_url": "https://featureassets.gocomics.com/assets/cc8c86f0dc97013fd91f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/frank-and-ernest/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Foxtrot",
+    "slug": "foxtrotespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/857b52c0e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/foxtrotespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Fox Trot Classics",
+    "slug": "foxtrotclassics",
+    "image_url": "https://featureassets.gocomics.com/assets/1448c1d0e058013fd9c4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/foxtrotclassics/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "For Better Or For Worse",
+    "slug": "forbetterorforworse",
+    "image_url": "https://featureassets.gocomics.com/assets/3a31b070e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/forbetterorforworse/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "F Minus",
+    "slug": "fminus",
+    "image_url": "https://featureassets.gocomics.com/assets/d3905000e072013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/fminus/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Flying Mc Coys",
+    "slug": "theflyingmccoys",
+    "image_url": "https://featureassets.gocomics.com/assets/910afd70e073013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/theflyingmccoys/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Flo And Friends",
+    "slug": "floandfriends",
+    "image_url": "https://featureassets.gocomics.com/assets/1adb5330dca6013fd925005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/floandfriends/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Fat Cats",
+    "slug": "fat-cats",
+    "image_url": "https://featureassets.gocomics.com/assets/5fe4bae0e769013fdb16005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/fat-cats/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Family Tree",
+    "slug": "familytree",
+    "image_url": "https://featureassets.gocomics.com/assets/edfcc7306939012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/familytree/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Elderberries",
+    "slug": "theelderberries",
+    "image_url": "https://featureassets.gocomics.com/assets/c4fdd2e07e76012ee3c400163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/theelderberries/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pooch Cafe",
+    "slug": "el-cafe-de-poncho",
+    "image_url": "https://featureassets.gocomics.com/assets/bf13f4a0e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/el-cafe-de-poncho/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Edge City",
+    "slug": "edge-city",
+    "image_url": "https://featureassets.gocomics.com/assets/26014450dfca013fd9a8005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/edge-city/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Duplex",
+    "slug": "duplex",
+    "image_url": "https://featureassets.gocomics.com/assets/b1b1b710dc8d013fd91a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/duplex/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Drabble",
+    "slug": "drabble",
+    "image_url": "https://featureassets.gocomics.com/assets/960deee0dc88013fd917005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/drabble/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Born Loser",
+    "slug": "don-brutus",
+    "image_url": "https://featureassets.gocomics.com/assets/589e5980e10b013fd9f9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/don-brutus/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Dogs Of C Kennel",
+    "slug": "dogsofckennel",
+    "image_url": "https://featureassets.gocomics.com/assets/ed153880dfa9013fd999005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/dogsofckennel/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Dog Eat Doug",
+    "slug": "dogeatdoug",
+    "image_url": "https://featureassets.gocomics.com/assets/37109db0d065013fd67a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/dogeatdoug/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Dinette Set",
+    "slug": "dinetteset",
+    "image_url": "https://featureassets.gocomics.com/assets/0a84b0806cac0132b7f1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/dinetteset/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Dick Tracy",
+    "slug": "dicktracy",
+    "image_url": "https://featureassets.gocomics.com/assets/4cf2bdd0df86013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/dicktracy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Diamond Lil",
+    "slug": "diamondlil",
+    "image_url": "https://featureassets.gocomics.com/assets/5b2e52b0c069013fd374005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/diamondlil/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "De Flocked",
+    "slug": "deflocked",
+    "image_url": "https://featureassets.gocomics.com/assets/603247e0e149013fda0d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/deflocked/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Day by Dave",
+    "slug": "day-by-dave",
+    "image_url": "https://featureassets.gocomics.com/assets/244a3540e089013fd9de005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/day-by-dave/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Dark Side Of The Horse",
+    "slug": "darksideofthehorse",
+    "image_url": "https://featureassets.gocomics.com/assets/2ebcaff0daf8013fd8b5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/darksideofthehorse/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Daddys Home",
+    "slug": "daddyshome",
+    "image_url": "https://featureassets.gocomics.com/assets/b26e4d40dfba013fd9a1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/daddyshome/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Phoebe And Her Unicorn",
+    "slug": "phoebe-and-her-unicorn",
+    "image_url": "https://featureassets.gocomics.com/assets/63029b1056ed0131611f001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/phoebe-and-her-unicorn/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Peanuts",
+    "slug": "peanuts-espanol",
+    "image_url": "https://featureassets.gocomics.com/assets/d1c66490e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/peanuts-espanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pearls Before Swine",
+    "slug": "pearlsbeforeswine",
+    "image_url": "https://featureassets.gocomics.com/assets/bd38a210dd56013fd94c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/pearlsbeforeswine/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Peanuts Begins",
+    "slug": "peanuts-begins",
+    "image_url": "https://featureassets.gocomics.com/assets/22b22140dd6d0133501f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/peanuts-begins/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Over The Hedge",
+    "slug": "overthehedge",
+    "image_url": "https://featureassets.gocomics.com/assets/2f304540df86013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/overthehedge/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Peanuts",
+    "slug": "peanuts",
+    "image_url": "https://featureassets.gocomics.com/assets/ea8a5db0dba5013fd8d9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/peanuts/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Overboard",
+    "slug": "overboardespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/6941af70bbbe012e2f8f00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/overboardespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Overboard",
+    "slug": "overboard",
+    "image_url": "https://featureassets.gocomics.com/assets/15dc8cc0dfb6013fd99e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/overboard/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Out of the Gene Pool",
+    "slug": "outofthegenepool",
+    "image_url": "https://featureassets.gocomics.com/assets/c01461b0621b012ee3c200163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/outofthegenepool/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Other Coast",
+    "slug": "theothercoast",
+    "image_url": "https://featureassets.gocomics.com/assets/9d71e980d0f2013fd6b3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/theothercoast/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "One Big Happy",
+    "slug": "onebighappy",
+    "image_url": "https://featureassets.gocomics.com/assets/665b41d05ce5012ee3bd00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/onebighappy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "On A Clair Day",
+    "slug": "onaclaireday",
+    "image_url": "https://featureassets.gocomics.com/assets/c50f7e00f31f012da5c700163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/onaclaireday/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ollie and Quentin",
+    "slug": "ollie-and-quentin",
+    "image_url": "https://featureassets.gocomics.com/assets/0b879630867a013329e1005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ollie-and-quentin/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Off The Mark",
+    "slug": "offthemark",
+    "image_url": "https://featureassets.gocomics.com/assets/73cef860e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/offthemark/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Norm Classics",
+    "slug": "thenorm",
+    "image_url": "https://featureassets.gocomics.com/assets/8c19a2009a51013eb772005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thenorm/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Non Sequitur",
+    "slug": "nonsequitur",
+    "image_url": "https://featureassets.gocomics.com/assets/029b9a20dbd5013fd8f0005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/nonsequitur/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Next Door Neighbors",
+    "slug": "next-door-neighbors",
+    "image_url": "https://featureassets.gocomics.com/assets/484be850dc81013fd914005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/next-door-neighbors/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Nest Heads",
+    "slug": "nestheads",
+    "image_url": "https://featureassets.gocomics.com/assets/1a1ba6ec2f3f102d94d7001438c0f03b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/nestheads/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Nancy",
+    "slug": "nancy",
+    "image_url": "https://featureassets.gocomics.com/assets/bf2a6110df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/nancy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Mutt And Jeff",
+    "slug": "muttandjeff",
+    "image_url": "https://featureassets.gocomics.com/assets/521f2590dd52013fd94b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/muttandjeff/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Mother Goose And Grimm",
+    "slug": "mother-goose-and-grimm",
+    "image_url": "https://featureassets.gocomics.com/assets/9ce40bd0dbc1013fd8e4005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/mother-goose-and-grimm/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Monty",
+    "slug": "monty",
+    "image_url": "https://featureassets.gocomics.com/assets/4a5492c0e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/monty/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Momma",
+    "slug": "momma",
+    "image_url": "https://featureassets.gocomics.com/assets/454bbfb0e084013fd9dc005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/momma/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Molly and the Bear",
+    "slug": "molly-and-the-bear",
+    "image_url": "https://featureassets.gocomics.com/assets/13bba0b0e6f0013fdb06005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/molly-and-the-bear/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Moderately Confused",
+    "slug": "moderately-confused",
+    "image_url": "https://featureassets.gocomics.com/assets/1b59d0b0e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/moderately-confused/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Miss Peach",
+    "slug": "miss-peach",
+    "image_url": "https://featureassets.gocomics.com/assets/2702fbe0941d013653f6005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/miss-peach/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Mike du Jour",
+    "slug": "mike-du-jour",
+    "image_url": "https://featureassets.gocomics.com/assets/c1f1de50e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/mike-du-jour/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Middletons",
+    "slug": "themiddletons",
+    "image_url": "https://featureassets.gocomics.com/assets/35d35ba0da05013fd86f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/themiddletons/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Meaning of Lila",
+    "slug": "meaningoflila",
+    "image_url": "https://featureassets.gocomics.com/assets/a334f3b0d0d0013fd6a6005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/meaningoflila/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Marmaduke",
+    "slug": "marmaduke",
+    "image_url": "https://featureassets.gocomics.com/assets/136f1d80e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/marmaduke/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Maria s Day",
+    "slug": "marias-day",
+    "image_url": "https://featureassets.gocomics.com/assets/e8a39150e6f2013fdb07005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/marias-day/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lug Nuts",
+    "slug": "lug-nuts",
+    "image_url": "https://featureassets.gocomics.com/assets/1a8ebb509dc8013fcbb2005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lug-nuts/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lucky Cow",
+    "slug": "luckycow",
+    "image_url": "https://featureassets.gocomics.com/assets/33c0eeda2a9f102d94d7001438c0f03b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/luckycow/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Luann",
+    "slug": "luannspanish",
+    "image_url": "https://featureassets.gocomics.com/assets/4bb93890a8e201381270005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/luannspanish/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Luann Againn",
+    "slug": "luann-againn",
+    "image_url": "https://featureassets.gocomics.com/assets/470b6c80cff1013fd65a005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/luann-againn/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Luann",
+    "slug": "luann",
+    "image_url": "https://featureassets.gocomics.com/assets/4e5eeb10e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/luann/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Grizzwells",
+    "slug": "los-osorios",
+    "image_url": "https://featureassets.gocomics.com/assets/9382402012860135a4cd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/los-osorios/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Loose Parts",
+    "slug": "looseparts",
+    "image_url": "https://featureassets.gocomics.com/assets/9f919c20d6fa013fd7f9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/looseparts/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Looks Good On Paper",
+    "slug": "looks-good-on-paper",
+    "image_url": "https://featureassets.gocomics.com/assets/ae67d770d595013fd79c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/looks-good-on-paper/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lola",
+    "slug": "lola-en-espanol",
+    "image_url": "https://featureassets.gocomics.com/assets/cdfd992066a80131b28e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lola-en-espanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lola",
+    "slug": "lola",
+    "image_url": "https://featureassets.gocomics.com/assets/61b93770c4f4013fd455005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lola/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Lockhorns",
+    "slug": "lockhorns",
+    "image_url": "https://featureassets.gocomics.com/assets/62bfd800dd45013fd944005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lockhorns/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Little Dog Lost",
+    "slug": "littledoglost",
+    "image_url": "https://featureassets.gocomics.com/assets/0d9a32b0e5c5013fda9c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/littledoglost/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lio",
+    "slug": "lioespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/b4de44d0e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lioespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lio",
+    "slug": "lio",
+    "image_url": "https://featureassets.gocomics.com/assets/b63d9f60df83013fd988005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lio/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lil Abner",
+    "slug": "lil-abner",
+    "image_url": "https://featureassets.gocomics.com/assets/97d19a7095f0012eb06f001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lil-abner/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Life on Earth",
+    "slug": "life-on-earth",
+    "image_url": "https://featureassets.gocomics.com/assets/1f6d3e20e5df013fdaa3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/life-on-earth/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Liberty Meadows",
+    "slug": "libertymeadows",
+    "image_url": "https://featureassets.gocomics.com/assets/0bba37f0d0c0013fd69b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/libertymeadows/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Lards World Peace Tips",
+    "slug": "lards-world-peace-tips",
+    "image_url": "https://featureassets.gocomics.com/assets/1319b8d0e4eb013fda64005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lards-world-peace-tips/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "La Cucaracha",
+    "slug": "la-cucaracha-en-espanol",
+    "image_url": "https://featureassets.gocomics.com/assets/ab9ee880e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/la-cucaracha-en-espanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "La Cucaracha",
+    "slug": "lacucaracha",
+    "image_url": "https://featureassets.gocomics.com/assets/c9850630e064013fd9ca005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/lacucaracha/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "The Knight Life",
+    "slug": "theknightlife",
+    "image_url": "https://featureassets.gocomics.com/assets/07380730e5e70132e625005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/theknightlife/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Frank And Ernest",
+    "slug": "justo-y-franco",
+    "image_url": "https://featureassets.gocomics.com/assets/00c6b8a0e119013fda01005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/justo-y-franco/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Street Scene",
+    "slug": "street-scene",
+    "image_url": "https://featureassets.gocomics.com/assets/586afff0e50e013fda6f005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/street-scene/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wu Mo",
+    "slug": "wumo",
+    "image_url": "https://featureassets.gocomics.com/assets/aa62d700dc82013fd914005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/wumo/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Working It Out",
+    "slug": "workingitout",
+    "image_url": "https://featureassets.gocomics.com/assets/b2d1b710c563013fd474005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/workingitout/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Working Daze",
+    "slug": "working-daze",
+    "image_url": "https://featureassets.gocomics.com/assets/5ff9ff50e6f3013fdb07005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/working-daze/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wizard Of Id",
+    "slug": "wizardofidespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/1a8137b0e077013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/wizardofidespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wizard of Id Classics",
+    "slug": "wizard-of-id-classics",
+    "image_url": "https://featureassets.gocomics.com/assets/061d2600d4cb013fd765005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/wizard-of-id-classics/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wizard Of Id",
+    "slug": "wizardofid",
+    "image_url": "https://featureassets.gocomics.com/assets/a6c04c70dbb4013fd8dd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/wizardofid/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wee Pals",
+    "slug": "weepals",
+    "image_url": "https://featureassets.gocomics.com/assets/98a7be70c563013fd474005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/weepals/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Warped",
+    "slug": "warped",
+    "image_url": "https://featureassets.gocomics.com/assets/f0f6e020e89f013fdb48005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/warped/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Wallace The Brave",
+    "slug": "wallace-the-brave",
+    "image_url": "https://featureassets.gocomics.com/assets/68487e10db01013fd8b9005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/wallace-the-brave/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Viivi and Wagner",
+    "slug": "viivi-and-wagner",
+    "image_url": "https://featureassets.gocomics.com/assets/03f64a50d7dd013fd82d005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/viivi-and-wagner/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "UFO",
+    "slug": "ufo",
+    "image_url": "https://featureassets.gocomics.com/assets/f981daf0e6e5013fdb00005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ufo/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Alley Oop",
+    "slug": "trucutu",
+    "image_url": "https://featureassets.gocomics.com/assets/6b88a970e12d013fda05005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/trucutu/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Thatababy 2026",
+    "slug": "thatababy",
+    "image_url": "https://featureassets.gocomics.com/assets/72d53790dc84013fd915005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/thatababy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Texts from Mittens",
+    "slug": "texts-from-mittens",
+    "image_url": "https://featureassets.gocomics.com/assets/43066320dfb6013fd99e005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/texts-from-mittens/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Tarzan",
+    "slug": "tarzan",
+    "image_url": "https://featureassets.gocomics.com/assets/6e1b9bc00e7601312708001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/tarzan/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Tank Mc Namara",
+    "slug": "tankmcnamara",
+    "image_url": "https://featureassets.gocomics.com/assets/86b56a90e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/tankmcnamara/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Sylvia",
+    "slug": "sylvia",
+    "image_url": "https://featureassets.gocomics.com/assets/88b0c6605d0c012ee3bd00163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/sylvia/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Super Fun Pak Comix",
+    "slug": "super-fun-pak-comix",
+    "image_url": "https://featureassets.gocomics.com/assets/e1458b1099aa013fcae0005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/super-fun-pak-comix/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Studio Jantze",
+    "slug": "studio-jantze",
+    "image_url": "https://featureassets.gocomics.com/assets/7775f1f0dca2013fd924005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/studio-jantze/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Strange Brew",
+    "slug": "strangebrew",
+    "image_url": "https://featureassets.gocomics.com/assets/3c61b830dd56013fd94c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/strangebrew/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Stone Soup",
+    "slug": "stonesoup",
+    "image_url": "https://featureassets.gocomics.com/assets/8dd8445000c8013d5605005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/stonesoup/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Speed Bump",
+    "slug": "speedbump",
+    "image_url": "https://featureassets.gocomics.com/assets/c61cba80dfa9013fd999005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/speedbump/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Skippy",
+    "slug": "skippy",
+    "image_url": "https://featureassets.gocomics.com/assets/b3cd7ca0a89f0132cd61005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/skippy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Skin Horse",
+    "slug": "skinhorse",
+    "image_url": "https://featureassets.gocomics.com/assets/626b5f501b29012f2fc700163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/skinhorse/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Shoe",
+    "slug": "shoe",
+    "image_url": "https://featureassets.gocomics.com/assets/812453a0daf1013fd8b3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/shoe/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Shermans Lagoon",
+    "slug": "shermanslagoon",
+    "image_url": "https://featureassets.gocomics.com/assets/e86c7180e074013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/shermanslagoon/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Scary Gary",
+    "slug": "scarygary",
+    "image_url": "https://featureassets.gocomics.com/assets/74cbee50d135013fd6bf005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/scarygary/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Rubes",
+    "slug": "rubes",
+    "image_url": "https://featureassets.gocomics.com/assets/f6b1b950bc6a013fd2ad005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/rubes/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Rose Is Rose",
+    "slug": "roseisrose",
+    "image_url": "https://featureassets.gocomics.com/assets/e5b2b010dc92013fd91c005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/roseisrose/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ripleys Believe It Or Not",
+    "slug": "ripleysbelieveitornot",
+    "image_url": "https://featureassets.gocomics.com/assets/11e7c7c0e066013fd9ca005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ripleysbelieveitornot/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ripleys Believe It Or Not",
+    "slug": "ripleys-en-espanol",
+    "image_url": "https://featureassets.gocomics.com/assets/d3015a90e162013fda12005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ripleys-en-espanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Rip Haywire",
+    "slug": "riphaywire",
+    "image_url": "https://featureassets.gocomics.com/assets/f2fbb9a0e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/riphaywire/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Red And Rover",
+    "slug": "redandrover",
+    "image_url": "https://featureassets.gocomics.com/assets/e73a1700e059013fd9c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/redandrover/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Real Life Adventures",
+    "slug": "reallifeadventures",
+    "image_url": "https://featureassets.gocomics.com/assets/d9dcb33031300130091a001dd8b71c47?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/reallifeadventures/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Reality Check",
+    "slug": "realitycheck",
+    "image_url": "https://featureassets.gocomics.com/assets/76a4df10e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/realitycheck/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Rabbits Against Magic",
+    "slug": "rabbitsagainstmagic",
+    "image_url": "https://featureassets.gocomics.com/assets/96fe89a0df27013fd97b005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/rabbitsagainstmagic/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Prickly City",
+    "slug": "pricklycity",
+    "image_url": "https://featureassets.gocomics.com/assets/6d212fe0e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/pricklycity/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pre Teena",
+    "slug": "preteena",
+    "image_url": "https://featureassets.gocomics.com/assets/28f357205f41012ee3c100163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/preteena/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pooch Cafe",
+    "slug": "poochcafe",
+    "image_url": "https://featureassets.gocomics.com/assets/61689960e047013fd9bd005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/poochcafe/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pluggers",
+    "slug": "pluggers",
+    "image_url": "https://featureassets.gocomics.com/assets/d3b0b820db24013fd8c6005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/pluggers/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Pickles",
+    "slug": "pickles",
+    "image_url": "https://featureassets.gocomics.com/assets/bcbd60c0dc80013fd914005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/pickles/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ziggy",
+    "slug": "ziggyespanol",
+    "image_url": "https://featureassets.gocomics.com/assets/a317c700aff5012e2f8800163e41dd5b?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ziggyespanol/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Ziggy",
+    "slug": "ziggy",
+    "image_url": "https://featureassets.gocomics.com/assets/374b9e00e075013fd9d3005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/ziggy/2027/01/02",
+    "category": "daily"
+  },
+  {
+    "name": "Zack Hill",
+    "slug": "zackhill",
+    "image_url": "https://featureassets.gocomics.com/assets/f1e6d680db23013fd8c5005056a9545d?optimizer=image&width=2800&quality=85",
+    "date": "2027-01-02",
+    "url": "https://www.gocomics.com/zackhill/2027/01/02",
+    "category": "daily"
+  }
+]
